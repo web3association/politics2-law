@@ -73,3 +73,9 @@ The answer, that the seller imposed a cost through false testimony and owes rest
 * **Application.** It is not yet clear how its proposals would be adopted, or who would apply its tests in practice.
 
 None of these settles whether the method is sound. Together they show what evidence would help: published volumes, worked cases and independent assessment.
+
+<br>
+
+## Applying the ideas to automated analysis
+
+The [engine of decidability](../superintelligence-and-law/engine-of-decidability.md) is a proposed application of these ideas. Its four possible answers, [role reversal](../superintelligence-and-law/testing-reciprocity.md) and [checks on generated testimony](../superintelligence-and-law/challenging-evidence.md) are ways to test the proposal. The Institute's account of decidability does not establish that any implementation is complete.

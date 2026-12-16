@@ -59,3 +59,5 @@ The same questions apply to decisions taken by code on Web3 networks, such as a 
 ## Cross-border cases and enforcement
 
 Return to the house sale across the boundary between two communities in [the worked example](../introduction/a-simple-worked-example.md). Both recognise the wrong, but they may disagree about which court hears the case, which procedure applies and how a judgment from one is enforced in the other. Agreements on jurisdiction and on mutual recognition of judgments let a shared protection work across borders. Without them, a wrongdoer can escape a judgment by moving assets or people to another jurisdiction. Extradition plays the same role in criminal cases, and usually requires that the act be an offence in both jurisdictions.
+
+For [machine-generated evidence](../superintelligence-and-law/challenging-evidence.md), identify the original material, translation and contested inference. Give each side time and independent help to question it. Where a deadline would make the challenge pointless, allow a pause or interim protection.

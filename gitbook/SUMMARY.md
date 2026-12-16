@@ -53,6 +53,16 @@
 * [Natural law and the United States](the-natural-law-institute/natural-law-and-the-united-states.md)
 * [Natural law beyond the United States](the-natural-law-institute/natural-law-beyond-the-united-states.md)
 
+## Superintelligence and law
+
+* [What could an engine of decidability settle?](superintelligence-and-law/engine-of-decidability.md)
+* [Testing reciprocity from every side](superintelligence-and-law/testing-reciprocity.md)
+* [Drafting and agreeing laws faster](superintelligence-and-law/drafting-and-agreeing-laws.md)
+* [What if every breach could be detected?](superintelligence-and-law/comprehensive-enforcement.md)
+* [Evidence, testimony and access to justice](superintelligence-and-law/challenging-evidence.md)
+* [When bringing a claim costs almost nothing](superintelligence-and-law/cheap-claims-and-lawfare.md)
+* [Who answers for an automated wrong?](superintelligence-and-law/remedies-for-automated-wrongs.md)
+
 ## Evidence and open questions
 
 * [Legal pluralism in practice](evidence-and-open-questions/legal-pluralism-in-practice.md)

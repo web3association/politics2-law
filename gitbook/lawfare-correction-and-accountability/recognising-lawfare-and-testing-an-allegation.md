@@ -67,3 +67,5 @@ Selective enforcement is best shown by comparison. Gather cases in which people 
 ## What evidence would change the assessment?
 
 An allegation should say in advance what would count against it. If comparable cases turn out to have been treated alike, the claim of selective enforcement fails. If no narrower rule would protect the universal interest, the claim that the law is unjust is weaker. Allegations that cannot be disproved are not evidence, and they weaken the case against real lawfare.
+
+Compare [mass claims arising from one error](../superintelligence-and-law/cheap-claims-and-lawfare.md) with repeated proceedings imposing costs on one critic. Include delay and abandoned defences when testing whether comparable conduct received different treatment.

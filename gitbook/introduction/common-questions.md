@@ -57,3 +57,9 @@ They can be held politically and professionally accountable, especially if they 
 ## What is the Natural Law Institute?
 
 An organisation associated with Curt Doolittle that is developing what it calls a science of decidability for law, built on reciprocity and truthful testimony. Much of its work is still in draft. See [the Natural Law Institute and its work](../the-natural-law-institute/the-natural-law-institute-and-its-work.md).
+
+<br>
+
+## What can superintelligence settle when people disagree about a law?
+
+An [engine of decidability](../superintelligence-and-law/engine-of-decidability.md) can show which conclusion follows from agreed premises. A dispute over [testimony](../superintelligence-and-law/challenging-evidence.md), authority or the fairness of a rule needs a hearing or a public choice.

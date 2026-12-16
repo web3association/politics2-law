@@ -41,3 +41,9 @@ Some of the arguments made here are moral and some are predictions. A moral prem
 3. Systematically collecting cases where viewpoint may have affected enforcement.
 4. Testing whether the Natural Law Institute's methods lead independent decision-makers to the same results in the same cases.
 5. Comparing regional trials run under a shared national process with changes regions make on their own, to see which produce evidence that other regions act on.
+
+<br>
+
+## Could another reader reproduce the decision?
+
+Give unfamiliar cases to unaided reviewers, readers using a published checklist and readers using [an engine of decidability](../superintelligence-and-law/engine-of-decidability.md). Record time, expense, reasons, reversals and which facts each relied on. Include a plausible false citation. Repeated agreement on an answer that rests on it is evidence of a shared error.

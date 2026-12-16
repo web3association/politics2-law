@@ -67,3 +67,5 @@ Every form of accountability needs a fair process. Findings of misconduct should
 ## Repairing institutions as well as individual cases
 
 Redress for individuals should come with changes that stop the harm recurring: new guidance for police and prosecutors, independent review of similar cases, changes to how officials are appointed, and published reports on what went wrong. The test of a reform is whether the same injustice could happen again under the next government, whichever side it represents.
+
+Under the [proposed redress process](../superintelligence-and-law/remedies-for-automated-wrongs.md), the commissioning body gives reasons, arranges immediate relief and pays redress where responsible. Record holders correct the underlying evidence. An independent reviewer can reopen similar cases without waiting for individual complaints.
