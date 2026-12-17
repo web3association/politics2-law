@@ -322,7 +322,7 @@ Independent assessments of the Institute's work are still scarce. Any added here
 
 <br>
 
-## Superintelligence and law
+## Superintelligence
 
 <br>
 

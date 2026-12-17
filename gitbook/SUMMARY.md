@@ -53,7 +53,7 @@
 * [Natural law and the United States](the-natural-law-institute/natural-law-and-the-united-states.md)
 * [Natural law beyond the United States](the-natural-law-institute/natural-law-beyond-the-united-states.md)
 
-## Superintelligence and law
+## Superintelligence <a href="#superintelligence-and-law" id="superintelligence-and-law"></a>
 
 * [What could an engine of decidability settle?](superintelligence-and-law/engine-of-decidability.md)
 * [Testing reciprocity from every side](superintelligence-and-law/testing-reciprocity.md)
