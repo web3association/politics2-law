@@ -1,0 +1,254 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Law",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#00005B",
+    "light": "#346DDB",
+    "dark": "#346DDB"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navigation": {
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
+      {
+        "group": "Introduction",
+        "pages": [
+          "introduction/the-argument-in-brief",
+          "introduction/a-simple-worked-example",
+          "introduction/common-questions"
+        ]
+      },
+      {
+        "group": "Understanding law",
+        "pages": [
+          "understanding-law/what-are-laws",
+          "understanding-law/different-types-of-law",
+          "understanding-law/international-law-constitutions-and-domestic-law",
+          "understanding-law/what-ownership-means-in-law"
+        ]
+      },
+      {
+        "group": "Good laws",
+        "pages": [
+          "good-laws/first-principles-harm-consent-and-reciprocity",
+          "good-laws/what-makes-a-good-law"
+        ]
+      },
+      {
+        "group": "Deciding laws",
+        "pages": [
+          "deciding-laws/democracy-representation-and-the-limits-of-majority-rule",
+          "deciding-laws/protecting-different-ways-of-life",
+          "deciding-laws/citizenship-membership-and-equal-treatment",
+          "deciding-laws/reasoned-law-making-in-practice",
+          "deciding-laws/changing-the-rules-fairly"
+        ]
+      },
+      {
+        "group": "Universal, national, regional and local laws",
+        "pages": [
+          "universal-national-regional-and-local-laws/which-laws-could-apply-everywhere",
+          "universal-national-regional-and-local-laws/how-to-choose-the-right-level",
+          "universal-national-regional-and-local-laws/where-each-kind-of-law-belongs"
+        ]
+      },
+      {
+        "group": "Punishment, remedies and justice",
+        "pages": [
+          "punishment-remedies-and-justice/one-wrong-several-possible-responses",
+          "punishment-remedies-and-justice/due-process-and-justice-across-jurisdictions"
+        ]
+      },
+      {
+        "group": "Lawfare, correction and accountability",
+        "pages": [
+          "lawfare-correction-and-accountability/recognising-lawfare-and-testing-an-allegation",
+          "lawfare-correction-and-accountability/challenging-a-law-and-securing-reform",
+          "lawfare-correction-and-accountability/accountability-and-redress-after-reform"
+        ]
+      },
+      {
+        "group": "The Natural Law Institute",
+        "pages": [
+          "the-natural-law-institute/the-natural-law-institute-and-its-work",
+          "the-natural-law-institute/natural-law-and-the-united-states",
+          "the-natural-law-institute/natural-law-beyond-the-united-states"
+        ]
+      },
+      {
+        "group": "Evidence and open questions",
+        "pages": [
+          "evidence-and-open-questions/legal-pluralism-in-practice",
+          "evidence-and-open-questions/what-the-evidence-can-establish"
+        ]
+      },
+      {
+        "group": "Background",
+        "pages": [
+          "background/a-short-history-of-legal-ideas-and-traditions"
+        ]
+      },
+      {
+        "group": "Resources",
+        "pages": [
+          "resources/connections-to-related-topics",
+          "resources/finding-and-reading-the-law",
+          "resources/glossary",
+          "resources/sources-and-further-reading"
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/law",
+      "destination": "/overview"
+    },
+    {
+      "source": "/law/overview",
+      "destination": "/overview"
+    },
+    {
+      "source": "/law/foreword-and-disclaimers",
+      "destination": "/foreword-and-disclaimers"
+    },
+    {
+      "source": "/law/introduction/law-at-a-glance",
+      "destination": "/introduction/the-argument-in-brief"
+    },
+    {
+      "source": "/law/introduction/a-simple-worked-example",
+      "destination": "/introduction/a-simple-worked-example"
+    },
+    {
+      "source": "/law/introduction/common-questions",
+      "destination": "/introduction/common-questions"
+    },
+    {
+      "source": "/law/understanding-law/what-are-laws",
+      "destination": "/understanding-law/what-are-laws"
+    },
+    {
+      "source": "/law/understanding-law/different-types-of-law",
+      "destination": "/understanding-law/different-types-of-law"
+    },
+    {
+      "source": "/law/understanding-law/international-law-constitutions-and-domestic-law",
+      "destination": "/understanding-law/international-law-constitutions-and-domestic-law"
+    },
+    {
+      "source": "/law/understanding-law/what-ownership-means-in-law",
+      "destination": "/understanding-law/what-ownership-means-in-law"
+    },
+    {
+      "source": "/law/good-laws/first-principles-harm-consent-and-reciprocity",
+      "destination": "/good-laws/first-principles-harm-consent-and-reciprocity"
+    },
+    {
+      "source": "/law/good-laws/what-makes-a-good-law",
+      "destination": "/good-laws/what-makes-a-good-law"
+    },
+    {
+      "source": "/law/deciding-laws/democracy-representation-and-the-limits-of-majority-rule",
+      "destination": "/deciding-laws/democracy-representation-and-the-limits-of-majority-rule"
+    },
+    {
+      "source": "/law/deciding-laws/protecting-different-ways-of-life",
+      "destination": "/deciding-laws/protecting-different-ways-of-life"
+    },
+    {
+      "source": "/law/deciding-laws/citizenship-membership-and-equal-treatment",
+      "destination": "/deciding-laws/citizenship-membership-and-equal-treatment"
+    },
+    {
+      "source": "/law/deciding-laws/reasoned-law-making-in-practice",
+      "destination": "/deciding-laws/reasoned-law-making-in-practice"
+    },
+    {
+      "source": "/law/deciding-laws/changing-the-rules-fairly",
+      "destination": "/deciding-laws/changing-the-rules-fairly"
+    },
+    {
+      "source": "/law/universal-national-regional-and-local-laws/which-laws-could-apply-everywhere",
+      "destination": "/universal-national-regional-and-local-laws/which-laws-could-apply-everywhere"
+    },
+    {
+      "source": "/law/universal-national-regional-and-local-laws/how-to-choose-the-right-level",
+      "destination": "/universal-national-regional-and-local-laws/how-to-choose-the-right-level"
+    },
+    {
+      "source": "/law/universal-national-regional-and-local-laws/where-each-kind-of-law-belongs",
+      "destination": "/universal-national-regional-and-local-laws/where-each-kind-of-law-belongs"
+    },
+    {
+      "source": "/law/punishment-remedies-and-justice/one-wrong-several-possible-responses",
+      "destination": "/punishment-remedies-and-justice/one-wrong-several-possible-responses"
+    },
+    {
+      "source": "/law/punishment-remedies-and-justice/due-process-and-justice-across-jurisdictions",
+      "destination": "/punishment-remedies-and-justice/due-process-and-justice-across-jurisdictions"
+    },
+    {
+      "source": "/law/lawfare-correction-and-accountability/recognising-lawfare-and-testing-an-allegation",
+      "destination": "/lawfare-correction-and-accountability/recognising-lawfare-and-testing-an-allegation"
+    },
+    {
+      "source": "/law/lawfare-correction-and-accountability/challenging-a-law-and-securing-reform",
+      "destination": "/lawfare-correction-and-accountability/challenging-a-law-and-securing-reform"
+    },
+    {
+      "source": "/law/lawfare-correction-and-accountability/accountability-and-redress-after-reform",
+      "destination": "/lawfare-correction-and-accountability/accountability-and-redress-after-reform"
+    },
+    {
+      "source": "/law/the-natural-law-institute/the-natural-law-institute-and-its-work",
+      "destination": "/the-natural-law-institute/the-natural-law-institute-and-its-work"
+    },
+    {
+      "source": "/law/the-natural-law-institute/natural-law-and-the-united-states",
+      "destination": "/the-natural-law-institute/natural-law-and-the-united-states"
+    },
+    {
+      "source": "/law/the-natural-law-institute/natural-law-beyond-the-united-states",
+      "destination": "/the-natural-law-institute/natural-law-beyond-the-united-states"
+    },
+    {
+      "source": "/law/evidence-and-open-questions/legal-pluralism-in-practice",
+      "destination": "/evidence-and-open-questions/legal-pluralism-in-practice"
+    },
+    {
+      "source": "/law/evidence-and-open-questions/what-the-evidence-can-establish",
+      "destination": "/evidence-and-open-questions/what-the-evidence-can-establish"
+    },
+    {
+      "source": "/law/background/a-short-history-of-legal-ideas-and-traditions",
+      "destination": "/background/a-short-history-of-legal-ideas-and-traditions"
+    },
+    {
+      "source": "/law/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-topics"
+    },
+    {
+      "source": "/law/resources/finding-and-reading-the-law",
+      "destination": "/resources/finding-and-reading-the-law"
+    },
+    {
+      "source": "/law/resources/glossary",
+      "destination": "/resources/glossary"
+    },
+    {
+      "source": "/law/resources/sources-and-further-reading",
+      "destination": "/resources/sources-and-further-reading"
+    },
+    {
+      "source": "/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-topics"
+    }
+  ]
+}
