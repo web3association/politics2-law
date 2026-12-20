@@ -1,0 +1,55 @@
+---
+description: >-
+  Three claims that need different evidence, applied with the same standard
+  whichever side holds power.
+---
+
+# Recognising lawfare and testing an allegation
+
+Lawfare is the use of law and legal process as a weapon against opponents rather than as a means of justice. It is a serious charge, and because it is easily made, it needs to be tested as carefully as the laws it criticises.
+
+## What does lawfare mean?
+
+The term was popularised in 2001 by Charles Dunlap, a US Air Force lawyer, to describe the use of law as a weapon in armed conflict. It is now used more widely for the use of legal rules and proceedings to defeat political opponents, silence critics or suppress a particular people. In that wider sense, lawfare can work through the content of a law, through the way it is enforced, or through the cost of the proceedings themselves.
+
+## Three claims, three kinds of evidence
+
+An allegation of lawfare usually combines three different claims, and each needs its own evidence:
+
+1. **The law is unjust.** The law itself fails the tests of a good law. The evidence is its text, its stated purpose and an analysis showing that it does not follow from a universal principle, fails the reversed-positions test or has a narrower alternative.
+2. **The law is applied selectively.** The law may be sound, but officials enforce it against one side and not the other. The evidence is comparable cases treated differently, such as similar conduct by people with different views leading to different outcomes.
+3. **The proceedings are the punishment.** Even without a conviction, the cost, delay and stress of investigation and trial silence the target. The evidence is a pattern of proceedings that rarely succeed but are brought again and again against the same people or views.
+
+Keeping the claims separate makes an allegation more credible. A sound law applied selectively calls for a different remedy from an unsound law applied evenly.
+
+## When proceedings themselves impose the burden
+
+Investigation, arrest, bail conditions, legal fees and years of uncertainty are punishments in themselves, whatever the verdict. Strategic lawsuits against public participation, often called SLAPPs, use the cost of litigation to silence journalists and campaigners. Some jurisdictions now let courts dismiss such claims early. Many US states have anti-SLAPP laws, and the European Union adopted a directive against them in 2024.
+
+## Liberal-leaning laws presented as universal
+
+A particular concern in many Western countries is liberal-leaning laws that present a contested liberal preference as a universal principle, and are then used to restrict speech, association or advocacy that challenges it. Examples of the kinds of law in question include:
+
+* offences of causing offence or distress through speech, defined by the listener's reaction rather than by any harm to their person or property;
+* rules that extend equality duties into private associations, preventing people from choosing whom they associate with;
+* restrictions on peaceful advocacy of particular political arrangements, such as ancestral forms of nationalism.
+
+Each can be tested. Does the law protect a universal interest, such as freedom from violence or fraud, or a preference? Would its supporters accept the same law if their opponents decided what counts as offensive or harmful? Is there a narrower rule, such as a prohibition on threats and incitement to violence, that would protect the universal interest without restricting peaceful advocacy? A law that fails these tests and is used to suppress dissenting views is a strong candidate for lawfare.
+
+## The same test reversed
+
+The same standard must apply when the positions are reversed. Suppose a nationalist government restricts liberal advocacy: it bans organisations that campaign for open immigration, or prosecutes speech that criticises the nation's founding people. The same three questions apply, and such laws would fail them for the same reasons. A test that condemns only the other side's laws is not a test.
+
+## Speech, protest and association
+
+Speech, protest and association deserve particular attention, because they are how people argue for changes in the law. A law that restricts them restricts the means of correcting every other law. The defensible limits are those that protect universal interests: threats, incitement to violence, fraud, defamation that causes real harm, and obstruction of other people's rights. Restrictions beyond these should carry a heavy burden of justification.
+
+## Comparing like cases across political viewpoints
+
+Selective enforcement is best shown by comparison. Gather cases in which people with different views did similar things, such as holding a demonstration, publishing a comment or organising a group, and compare how the authorities responded: whether they investigated, arrested, charged and convicted, and how long each stage took. Consistent differences that track viewpoint and cannot be explained by differences in conduct are evidence of selective enforcement.
+
+## What evidence would change the assessment?
+
+An allegation should say in advance what would count against it. If comparable cases turn out to have been treated alike, the claim of selective enforcement fails. If no narrower rule would protect the universal interest, the claim that the law is unjust is weaker. Allegations that cannot be disproved are not evidence, and they weaken the case against real lawfare.
+
+Compare [mass claims arising from one error](../superintelligence-and-law/cheap-claims-and-lawfare.md) with repeated proceedings imposing costs on one critic. Include delay and abandoned defences when testing whether comparable conduct received different treatment.

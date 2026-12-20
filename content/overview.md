@@ -1,0 +1,30 @@
+# Overview
+
+![](../assets/images/law-header.png)
+
+Every society has to decide what its members may require of one another. Some answers are hard to dispute: people should not be killed, assaulted, enslaved, robbed or defrauded. Others vary from place to place: which language public services use, how land may be developed, who may settle and on what terms. Law is the means by which those answers become binding.
+
+A good law follows from first principles and can be justified to everyone it binds, including the people who voted against it. A majority can choose between options that are all permissible, but a vote cannot make an unjust law just.
+
+Three kinds of rule can therefore be distinguished: universal protections, which have a strong claim to apply everywhere, conventions, where everyone following the same rule matters more than its content, and local choices, where different peoples can legitimately decide differently.
+
+## Outcomes
+
+* Everyone is protected against wrongs such as murder, assault, enslavement, theft and fraud, whoever holds power.
+* Laws can be justified to everyone they bind, including those who voted against them.
+* Peoples with different ways of life can live by their own choices, and no group's preferences, liberal or nationalist, are imposed on people who do not share them.
+* People know in advance what the law requires of them, and it is applied in the same way to everyone in the same position.
+* The law cannot be used as a weapon against opponents.
+* Laws that fail are corrected, and the people they harmed are put right.
+
+## Recommendations
+
+* **Protect everyone against basic wrongs:** Apply [universal protections](universal-national-regional-and-local-laws/which-laws-could-apply-everywhere.md) to everyone in a territory, and place them beyond the reach of a majority vote.
+* **Test every law:** State its purpose and principle, [reverse the positions](good-laws/what-makes-a-good-law.md), check that it is clear and compare it with narrower alternatives. Identify [what can be settled](superintelligence-and-law/engine-of-decidability.md), [reverse the roles](superintelligence-and-law/testing-reciprocity.md) and [compare narrower drafts](superintelligence-and-law/drafting-and-agreeing-laws.md) under [full enforcement](superintelligence-and-law/comprehensive-enforcement.md).
+* **Leave other choices to the people affected:** Decide matters such as language, land use and membership [at the level that bears the consequences](universal-national-regional-and-local-laws/how-to-choose-the-right-level.md), within the universal protections.
+* **Protect dissenters within every community:** Where a community governs itself, keep [its members' universal protections](deciding-laws/protecting-different-ways-of-life.md), their freedom to argue for change and their freedom to leave with their property.
+* **Share prohibitions but allow different responses:** Let communities choose their own [remedies, punishments and procedures](punishment-remedies-and-justice/one-wrong-several-possible-responses.md), provided each meets the standards of [due process](punishment-remedies-and-justice/due-process-and-justice-across-jurisdictions.md).
+* **Make laws in the open:** Publish [the purpose, evidence and draft](deciding-laws/reasoned-law-making-in-practice.md), have an independent body scrutinise it before the vote and give reasons for the decision.
+* **Build in review:** Say in advance what evidence would show that a law is not working, then [amend it, repeal it or let it expire](deciding-laws/reasoned-law-making-in-practice.md#amend-repeal-or-let-the-law-expire).
+* **Change rules fairly:** Where people have relied on the old rules, use [notice, phasing and compensation](deciding-laws/changing-the-rules-fairly.md).
+* **Challenge laws that fail the tests:** Keep [independent routes to reform](lawfare-correction-and-accountability/challenging-a-law-and-securing-reform.md) open, and provide [redress](lawfare-correction-and-accountability/accountability-and-redress-after-reform.md) to the people an unsound law has harmed.
