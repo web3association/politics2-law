@@ -10,7 +10,7 @@ Three kinds of rule can therefore be distinguished: universal protections, which
 
 <br>
 
-## Outcomes
+## Desired outcomes
 
 * Everyone is protected against wrongs such as murder, assault, enslavement, theft and fraud, whoever holds power.
 * Laws can be justified to everyone they bind, including those who voted against them.
