@@ -15,7 +15,7 @@ A law is a rule that a community will enforce, if necessary by force. That power
 3. **Reverse the positions.** Ask whether the people proposing the rule would accept it if their opponents administered it. A rule that fails this test protects one side rather than a principle.
 4. **Check that it works.** A sound principle can still produce a bad law if the rule is vague, costly to enforce or ineffective. Compare it with narrower alternatives.
 5. **Leave the rest to the people affected.** Where no universal principle settles a question, such as language, land use or membership, the decision belongs with the community that bears its consequences, and different communities can decide differently.
-6. **Provide for review.** Every law needs an independent way to challenge it, correct errors and repeal it when it fails.
+6. **Provide for review.** Every law needs an independent way to challenge it, correct errors and repeal it when it fails. Even a sound law can lead to [a finding that deserves another hearing](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md) if the evidence behind it changes.
 
 Two consequences follow. A majority can choose between options that are all permissible, but it cannot vote away a universal protection. If a faction killed members of another group, gained a majority as a result and voted itself immunity, the vote would record a preference. It would not make the killing lawful in any sense that matters. And the most logical law should be adopted even when a count of preferences points elsewhere, because a law has to be justifiable to the people it binds, including those who voted against it.
 

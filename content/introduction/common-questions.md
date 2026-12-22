@@ -45,3 +45,7 @@ An organisation associated with Curt Doolittle that is developing what it calls 
 ## What can superintelligence settle when people disagree about a law?
 
 An [engine of decidability](../superintelligence-and-law/engine-of-decidability.md) can show which conclusion follows from agreed premises. A dispute over [testimony](../superintelligence-and-law/challenging-evidence.md), authority or the fairness of a rule needs a hearing or a public choice.
+
+## If P = NP, could a court still rely on digital records?
+
+A proof alone would give little reason to doubt a specific document. If the service that confirmed its origin became unreliable, ask which finding depended on it. A builder might confirm a repair from personal knowledge while knowing nothing about what the seller told the buyer. The [dispute over £60,000 of repairs](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md) shows when that difference could justify another hearing. Where many decisions depended on one source, [investigate the shared fault once](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md#when-should-one-decision-cover-many-cases) and give each party a chance to show why their case differs.

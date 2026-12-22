@@ -38,6 +38,14 @@ Conventions also include units of measurement, filing deadlines, document format
 
 A level should take on only what it can fund and enforce. A rule that a wealthy region can enforce may be impossible for a poorer one, and a small community may lack the courts or inspectors a rule needs. Where a lower level cannot carry out a decision well, it can share the work with its neighbours or ask a higher level to carry it out, while keeping the choice itself.
 
+## Can a village hear a case against itself?
+
+A village can now afford to administer its own grants. Its only reviewer helped write the decision to refuse a resident funding. A second automated assessment could check the arithmetic and still rely on the same disputed account of what the resident asked for.
+
+Let the village decide the programme within its powers. Arrange an outside hearing where it cannot provide an impartial one locally. Give the reviewer access to the relevant evidence, the authority to order a remedy and a way to make the village comply before the opportunity is lost. Keep a record of who may act if the usual reviewer has a conflict.
+
+Test the reverse case too. A regional service that hears few appeals may be slow or inaccessible in the resident's language. If a genuinely independent local reviewer can act faster, retain local hearings with a wider route for conflicts. Reconsider the division of work when the community can actually deliver the same protection.
+
 ## A river shared by several regions
 
 Three regions sit along one river. The upstream region wants to allow building on its floodplain. Doing so would speed the flow of water downstream and raise the risk of flooding in the two regions below.

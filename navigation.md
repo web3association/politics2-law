@@ -60,6 +60,7 @@
 * [Drafting and agreeing laws faster](content/superintelligence-and-law/drafting-and-agreeing-laws.md)
 * [What if every breach could be detected?](content/superintelligence-and-law/comprehensive-enforcement.md)
 * [Evidence, testimony and access to justice](content/superintelligence-and-law/challenging-evidence.md)
+* [Would P = NP reopen earlier decisions?](content/superintelligence-and-law/p-versus-np-and-earlier-decisions.md)
 * [When bringing a claim costs almost nothing](content/superintelligence-and-law/cheap-claims-and-lawfare.md)
 * [Who answers for an automated wrong?](content/superintelligence-and-law/remedies-for-automated-wrongs.md)
 

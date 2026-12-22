@@ -59,6 +59,10 @@ A workable position follows from the principles used throughout these pages:
 | Contributionist organisations, proposed in [Contributionism](https://docs.contributionism.io) | Existing shareholders and founders                                        | Choice: conversion only with the agreement the organisation's rules and company law require, and existing shares exchanged or bought out at a fair value rather than cancelled          |
 | Changes to citizenship rules, discussed in [Nationalism](https://docs.nationalism.io)         | Existing citizens and long-term residents                                 | New rules for future applicants, and any change to existing status only after individual review, with a secure alternative nationality, a right of appeal and status kept during review |
 
+## Changing the evidence needed to keep a right
+
+A new register might require stronger evidence for future transfers. Applying that standard to purchases made years ago could deprive a buyer of property because they never kept documents nobody asked for. Permit independent records and witnesses, notify competing claimants and hear objections before cancelling a disputed entry. Distinguish a change in what is required next time from [a reason to reopen an earlier finding](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md).
+
 ## Where nations differ
 
 How much notice is enough, whether grandfathering should be allowed, and how much hardship relief to give are choices each nation makes in its own circumstances. The limits that apply everywhere are narrower: no retrospective punishment, no taking of property without fair compensation, and no withdrawal of status without due process.
