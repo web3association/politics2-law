@@ -10,7 +10,7 @@ A first principle is a starting point that does not depend on any particular law
 
 ## What counts as a first principle?
 
-A first principle should meet three conditions. It should be acceptable to people whatever they want from life, because it protects the conditions for pursuing anything at all. It should survive the reversed-positions test, so that the people asserting it would accept it when it is applied against them. And it should be specific enough to decide cases. A general call to be fair is not a first principle. A rule against taking what another person has made or lawfully acquired is.
+A first principle should meet three conditions. It should be acceptable to people whatever they want from life, because it protects the conditions for pursuing anything at all. It should survive the reversed-positions test, so that the people asserting it would accept it when it is applied against them. And it should be specific enough to decide cases. A general call to be fair is not a first principle. A rule against taking what another person has made or justly acquired is. If we took the existing law as the test of a just acquisition, we could never use the principle to challenge that law.
 
 ## Bodily integrity and freedom from coercion
 
@@ -26,7 +26,13 @@ The reversed-positions test is powerful here but not complete. It can expose a d
 
 ## Consent, deception and voluntary exchange
 
-An exchange benefits both sides only when both understand what they are agreeing to. Fraud breaks that condition: the victim consents to one thing and gets another. That is why fraud is treated as a form of theft. Consent obtained by deception, or by withholding facts one party is obliged to disclose, is not real consent.
+For an exchange to be voluntary, both sides must understand what they are agreeing to. Fraud breaks that condition: the victim consents to one thing and gets another. Even a buyer who later sells at a profit may have been deceived into paying too much. Consent obtained by deception, or by withholding facts one party is obliged to disclose, is not real consent.
+
+## Why may a law bind someone who never agreed to it?
+
+Consent can explain why a promise binds the person who made it. It cannot explain why a prohibition on assault binds the attacker. If the attacker could withhold consent to being restrained, the victim's freedom would depend on the attacker's permission. The same reason that justifies restraining the attacker limits what may be done to them once the danger has passed.
+
+A driver who would prefer to drive on the other side of the road has a different reason to accept the law. Drivers need a common rule even though either side would do. Where people can safely decide for themselves, that reason disappears.
 
 ## Truthful testimony
 
@@ -36,7 +42,7 @@ Courts, contracts and markets all depend on people telling the truth when it mat
 
 The reversed-positions test asks whether the people proposing a rule would accept it if their opponents held power and administered it against them. It is a form of reciprocity, and versions of it appear in many traditions, from the golden rule to Kant's requirement that a person act only on a principle they could will to be a universal law.
 
-The test does two jobs. It filters out rules that protect one side rather than a principle. And it identifies rules that everyone can accept, because each person gains as much from them as they are constrained by them.
+The test exposes rules that protect one side rather than a principle. But two wealthy people might each accept a £500 fee for bringing a case to court, whichever of them had to pay it. A third person with £50 to spare could never bring a case at all. Reversing the positions of the first two tells us nothing about the third. That is why the test needs to include [everyone affected](../superintelligence-and-law/testing-reciprocity.md).
 
 ## When principles pull in different directions
 

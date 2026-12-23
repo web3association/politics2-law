@@ -12,11 +12,11 @@ A law is a rule that a legal system recognises as binding and is prepared to enf
 
 Suppose a family wants to build an extension on their house.
 
-* **A neighbourly custom.** For generations, people on the street have not built anything that blocks a neighbour's morning light. No one wrote it down. It binds through reputation and the expectation that neighbours will return the favour, and it is enforced by disapproval rather than by a court. Some legal systems let a long-standing practice harden into a legal right. In England and Wales, for example, a right to light can be acquired after twenty years of uninterrupted enjoyment.
+* **A neighbourly custom.** For generations, people on the street have not built anything that blocks a neighbour's morning light. No one wrote it down. It binds through reputation and the expectation that neighbours will return the favour, and it is enforced by disapproval rather than by a court. In England and Wales a separate [right to light](https://www.legislation.gov.uk/ukpga/Will4/2-3/71/section/3) can arise after twenty years of uninterrupted enjoyment of light to a building. A sunny garden alone gives no such right.
 * **A private covenant.** When the land was sold decades ago, the seller attached a restrictive covenant forbidding any building over two storeys. It was made by agreement, binds later owners where the law lets it run with the land, and can be enforced in court by those who benefit from it.
 * **A planning rule.** The local authority requires permission for extensions above a certain size. The rule was made under legislation, binds everyone in the area, is enforced by the authority, and can be challenged by appeal or in court.
 
-All three rules govern the same conduct, but their authority comes from different places: shared practice, consent and public power.
+All three rules govern the same conduct, but their authority comes from different places: shared practice, consent and public power. Even if the council grants [planning permission](https://www.coventry.gov.uk/property-searches/restrictive-covenants-information-apply) for a third storey, the covenant can still prevent the family from building it.
 
 ## What gives a rule legal force?
 
@@ -41,7 +41,7 @@ Legislatures make statutes. Ministers and agencies make regulations under powers
 
 ## Can a valid law be unjust?
 
-Yes. A rule can pass every test of legal validity and still be unjust. History has many examples, from laws that permitted slavery to laws that stripped particular peoples of citizenship and property. The question is what follows. Legal positivists hold that an unjust rule is still law, although it may be wrong to obey it. Natural lawyers hold that a sufficiently unjust rule lacks the authority of law altogether. In 1963, jailed in Birmingham, Alabama, for leading a protest march that a court had banned, Martin Luther King Jr. drew on Augustine and Aquinas to argue that an unjust law is no law at all. One of his tests was whether a majority imposes a law on a minority that it does not apply to itself. He also held that anyone who breaks such a law should do so openly and accept the penalty. On both views, the fact that a rule is valid does not show that it is legitimate.
+Yes. A rule can pass every test of legal validity and still be unjust. History has many examples, from laws that permitted slavery to laws that stripped particular peoples of citizenship and property. The question is what follows. Legal positivists hold that an unjust rule can still be law, although it may be wrong to obey it. Some [natural lawyers](https://plato.stanford.edu/entries/natural-law-theories/) hold that a sufficiently unjust rule lacks the authority of law altogether. In 1963, jailed in Birmingham, Alabama, for leading a protest march that a court had banned, Martin Luther King Jr. drew on Augustine and Aquinas to argue that an unjust law is no law at all. One of his tests was whether a majority imposes a law on a minority that it does not apply to itself. He also held that anyone who breaks such a law should do so openly and accept the penalty. On both views, the fact that a rule is valid does not show that it is legitimate.
 
 ## Legality and legitimacy
 

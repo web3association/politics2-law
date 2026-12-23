@@ -8,17 +8,21 @@ description: >-
 
 When an unsound law is finally changed, two questions remain. What is owed to the people it harmed? And what responsibility do the people who made and enforced it bear? The first question comes first, because the people harmed have the strongest claim.
 
+Changing a rule does not by itself show that it was wrong. Suppose a town moves the start of a parking restriction from 8 am to 9 am because a school changes its hours. An earlier fine at 8.30 am may have been entirely justified. If the signs always said 9 am, even those who paid without objecting have a claim to a refund.
+
 ## Identify the harm and the remedy
 
 Remedies should match the harm:
 
-* **Release** for people imprisoned under the law.
+* **Release** for people imprisoned under the law where no lawful grounds for detention remain.
 * **A new hearing**, or the quashing of convictions, where the law or its application was unjust.
 * **Restoration of property** taken under it.
 * **Compensation** for losses that cannot be restored, including lost earnings and legal costs.
 * **Correction of the public record**, so that a criminal record or a public accusation no longer follows the person.
 
 The UK's response to the Post Office Horizon scandal, which quashed convictions by statute and set up compensation schemes, shows how much work redress can involve, and how long it can take when institutions resist.
+
+An authority that waits for complaints will miss some of those it harmed. It should search its own records, notify those affected and offer a way to establish losses where records are missing. Repaying money wrongly taken need not wait for a finding of misconduct.
 
 ## Notice: officials who were shown the defect
 
@@ -40,9 +44,11 @@ Criminal punishment is different from political and professional accountability.
 
 Officials can still be prosecuted for acts that were crimes at the time, such as fabricating evidence, perverting the course of justice or assault, even if they committed those acts while enforcing an unjust law.
 
-## The exception for acts criminal under general principles of law
+## Acts criminal under general principles of law
 
-Article 15 contains one exception. It does not prevent the trial and punishment of acts that, when committed, were criminal according to the general principles of law recognised by the community of nations. The exception reflects the principle applied after the Second World War, when leaders were tried for acts their own laws had permitted. It applies to the gravest wrongs, such as murder, enslavement and the persecution of a people, and it is the established route by which violations of universal protections can be punished even where a local law claimed to allow them. It does not cover ordinary disagreement about a contested law.
+[Article 15(2)](https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf#page=7) does not prevent the trial and punishment of acts that, when committed, were criminal according to the general principles of law recognised by the community of nations. A later majority's condemnation cannot supply the missing offence.
+
+Under the [Nürnberg Principles](https://legal.un.org/ilc/texts/instruments/english/draft_articles/7_1_1950.pdf), neither public office nor the absence of a domestic penalty excuses an international crime. Following orders is no defence where a moral choice was possible. The court still needs jurisdiction and the prosecution must prove the individual's responsibility for the offence.
 
 ## Independent findings and fair hearings
 

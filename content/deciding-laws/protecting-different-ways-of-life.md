@@ -21,13 +21,13 @@ Separating the decisions shows that most of the dispute concerns local choices, 
 
 ## Private association and public authority
 
-Freedom of association lets people choose whom they live, worship, work and celebrate with. A private association that admits only members of a particular people, faith or political persuasion imposes no cost on outsiders that they did not already face. Using public authority to require or forbid such associations is different, because it imposes one group's preference on everyone else. As a rule, private association should be left free, while public institutions should be shaped by the community that funds them and bears their consequences.
+Freedom of association lets people choose whom they live, worship, work and celebrate with. A private association that admits only members of a particular people, faith or political persuasion may leave outsiders free to form one of their own. That answer carries little weight if the association controls the only school in the district. Using public authority to require or forbid such associations is different, because it imposes one group's preference on everyone else. As a rule, private association should be left free, while public institutions should be shaped by the community that funds them and bears their consequences.
 
 ## Universal protections for everyone, membership rules that can differ
 
 A useful line runs between protection and membership. Universal protections, against murder, assault, theft and fraud, together with the right to a fair hearing, apply to everyone in a territory, whether they are citizens, residents or visitors. Membership rules, such as who may become a citizen, vote in national elections or hold certain offices, can legitimately differ between communities.
 
-A community that reserves national voting for its long-established population, as some ancestral models propose, has not denied anyone protection against violence or fraud. A community that opens citizenship to everyone who settles has not denied the first community's right to choose differently. What international and domestic law allow membership rules to do, and the protections everyone keeps, is set out in [citizenship, membership and equal treatment in law](citizenship-membership-and-equal-treatment.md).
+A community that reserves national voting for its long-established population, as some ancestral models propose, has not, by that decision alone, denied anyone protection against violence or fraud. It still owes an explanation to people who live under its laws and may never have a say in changing them. Deciding whom to admit to citizenship and denying some existing citizens a vote because of their ancestry raise different questions. A community that opens citizenship to everyone who settles has not denied the first community's right to choose differently. What international and domestic law allow membership rules to do, and the protections everyone keeps, is set out in [citizenship, membership and equal treatment in law](citizenship-membership-and-equal-treatment.md).
 
 ## Cultural continuity and citizenship
 
@@ -48,4 +48,4 @@ Protection against domination at national level can recreate domination at a sma
 
 ## Would the arrangement survive a change of majority?
 
-The final test of any settlement is to imagine the majority changing. If liberals became a minority, would they accept the protections they now offer nationalists? If ancestral nationalists became a minority, would they accept the arrangements they now propose for liberals? A settlement that each side would accept from either position is stable. A settlement that works only while one side holds power is a truce, and it will be undone when the balance shifts.
+The final test of any settlement is to imagine the majority changing. If liberals became a minority, would they accept the protections they now offer nationalists? If ancestral nationalists became a minority, would they accept the arrangements they now propose for liberals? A settlement that each side would accept from either position has a better chance of lasting. A settlement that works only while one side holds power is a truce, and it will be undone when the balance shifts.

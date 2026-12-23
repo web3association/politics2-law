@@ -6,11 +6,13 @@ description: >-
 
 # Which laws could apply everywhere?
 
-Some protections appear in almost every legal system in history: against killing, violence, theft and deception. That suggests, though it does not prove, that they rest on something deeper than local preference. The candidates are set out below, with the argument for each and the cases where agreement runs out.
+Some protections recur across very different legal systems: against killing, violence, theft and deception. That suggests, though it does not prove, that they rest on something deeper than local preference. The candidates are set out below, with the argument for each and the cases where agreement runs out.
 
 ## What would make a principle universal?
 
-A principle is a candidate for universal protection if three things are true. It protects a condition that everyone needs, whatever they want from life. It survives the reversed-positions test, so its proponents accept it when it is applied against themselves. And it can be stated precisely enough to decide cases in very different societies.
+A principle is a candidate for universal protection if three things are true. It protects a condition that everyone needs, whatever they want from life. It survives the [reversed-positions test](../good-laws/first-principles-harm-consent-and-reciprocity.md), so its proponents accept it when it is applied against themselves. And it can be stated precisely enough to decide cases in very different societies.
+
+The argument reaches only as far as the need it establishes. Anyone accused of a wrong needs an impartial hearing. It would take a further argument to show that everyone needs a jury of twelve.
 
 ## Ought to apply everywhere, or already recognised everywhere?
 
@@ -18,15 +20,15 @@ Two claims are easily confused. One is normative: a principle ought to apply eve
 
 ## Protection against killing, violence and enslavement
 
-These are the strongest candidates. They protect life and bodily integrity, on which every other plan depends, and no one can coherently claim a right to kill or enslave others while denying them the same right. International law treats the prohibitions on genocide, slavery and torture as peremptory norms that no state may set aside.
+These are the strongest candidates. They protect life and bodily integrity, on which every other plan depends, and each person has as much claim to that protection as anyone else. International law treats the prohibitions on genocide, slavery and torture as [peremptory norms](https://legal.un.org/ilc/texts/instruments/english/draft_articles/1_14_2022.pdf#page=6) that no state may set aside. A case for protecting everyone against fraud need not depend on fraud having the same status in international law.
 
 ## Protection against dispossession and deception
 
-Theft and fraud follow closely. Every legal system recognises some form of property and some duty of honesty in exchange, because cooperation is impossible without them. The content of property rights varies more than the prohibition on killing does. Societies differ on who may own land, how it is transferred and what counts as abandonment. The core principle, that no one may take what another holds by force or deception, is widely shared.
+Theft and fraud follow closely. Widely differing legal systems recognise some form of property and some duty of honesty in exchange, because cooperation is impossible without them. The content of property rights varies more than the prohibition on killing does. Societies differ on who may own land, how it is transferred and what counts as abandonment. The core principle, that no one may take by force or deception what another is entitled to keep, is widely shared.
 
 ## What makes a killing wrongful?
 
-Calling an act murder already implies that the killing was wrongful, so the claim that murder is prohibited everywhere is close to circular. The harder and more useful question is what makes a killing wrongful in every society. A defensible answer is that a killing is wrongful when it is intentional or reckless and is not necessary to prevent an equal or greater wrong, as in self-defence. Societies then differ on the details: the degree of intention required, whether provocation reduces the offence, and how much force is reasonable.
+Calling an act murder already implies that the killing was wrongful, so the claim that murder is prohibited everywhere is close to circular. The harder and more useful question is what makes a killing wrongful in every society. Preventing a greater loss of life cannot by itself justify killing. A surgeon might save two patients by killing a healthy stranger for their organs. In self-defence the force is directed against the person posing the threat and must be necessary and proportionate to it. Societies then differ on the details: the degree of intention required, whether provocation reduces the offence, and how much force is reasonable.
 
 ## Shared protections, different legal definitions
 
@@ -34,10 +36,10 @@ England and Wales distinguish murder from manslaughter, largely by intention. Ma
 
 ## Hard cases: self-defence, ownership and consent
 
-* **Self-defence.** Every legal system allows it, but they differ on retreat. Many US states have stand-your-ground laws that remove any duty to retreat, while others require a person to retreat outside the home if they can do so safely. In England and Wales there is no strict duty to retreat, but whether retreat was possible bears on whether the force used was reasonable.
+* **Self-defence.** Legal systems differ on retreat. In [New York](https://www.nysenate.gov/legislation/laws/PEN/35.15), someone facing deadly force generally has to retreat before using deadly force if they know they can do so in complete safety to themselves and others. An exception covers someone in their own home who did not start the aggression. In [England and Wales](https://www.legislation.gov.uk/ukpga/2008/4/section/76) there is no strict duty to retreat, but whether retreat was possible bears on whether the force used was reasonable.
 * **Ownership.** When two peoples claim the same land, the prohibition on theft does not say who owns it. That depends on evidence and on rules about how long a claim survives.
-* **Consent.** The age at which a person can consent to sex is commonly set between 14 and 18. The principle that consent must be real is universal. Where the line is drawn is a local judgement about when real consent becomes possible.
+* **Consent.** The principle that consent must be real is universal. Communities differ on the age at which a person may consent to sex. Reaching that age cannot turn coercion into consent.
 
 ## Who may challenge a claim of universality?
 
-Anyone bound by a rule may challenge the claim that it is universal, and the burden of proof lies with whoever makes the claim. A universal claim that cannot be defended against reasoned objection should be treated as a local choice. That guards against the main danger of universal claims: a powerful group presenting its own preferences as obligations that bind everyone. See [recognising lawfare and testing an allegation](../lawfare-correction-and-accountability/recognising-lawfare-and-testing-an-allegation.md).
+Anyone bound by a rule may challenge the claim that it is universal, and the burden of proof lies with whoever makes the claim. A universal claim that cannot be defended against reasoned objection should be treated as a local choice, within the protections that still hold. Disagreement about a duty to retreat leaves the case against wrongful killing intact. Requiring each claim to be defended guards against the main danger of universal claims: a powerful group presenting its own preferences as obligations that bind everyone. See [recognising lawfare and testing an allegation](../lawfare-correction-and-accountability/recognising-lawfare-and-testing-an-allegation.md).

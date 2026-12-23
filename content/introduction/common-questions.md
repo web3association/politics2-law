@@ -20,7 +20,7 @@ Many decisions are choices between options that are all permissible, and the peo
 
 ## Isn't a universal core just one group's preferences?
 
-It would be if it were chosen by counting preferences. The claim is narrower: some protections, such as those against murder and fraud, can be justified to anyone, whatever their culture, because everyone needs them from everyone else. That claim should be tested. The universal core is also small: the prohibitions themselves make up well under 1% of statute law, and everything else belongs at national, regional or local level. See [which laws could apply everywhere?](../universal-national-regional-and-local-laws/which-laws-could-apply-everywhere.md) and [where each kind of law belongs](../universal-national-regional-and-local-laws/where-each-kind-of-law-belongs.md).
+It would be if it were chosen by counting preferences. The claim is narrower: some protections, such as those against murder and fraud, can be justified to anyone, whatever their culture, because everyone needs them from everyone else. That claim should be tested. A few universal principles can have a very wide application. The right to a fair hearing, for example, can apply to disputes in every area of law. See [which laws could apply everywhere?](../universal-national-regional-and-local-laws/which-laws-could-apply-everywhere.md) and [where each kind of law belongs](../universal-national-regional-and-local-laws/where-each-kind-of-law-belongs.md).
 
 ## Who decides what is universal?
 
@@ -32,11 +32,11 @@ Yes. Agreeing that fraud is wrong does not settle whether the response should be
 
 ## Isn't calling a law lawfare just disagreeing with it?
 
-Not if the claim is made carefully. Lawfare is a claim about how law is used, and it needs evidence: that a law fails the tests of a good law, that it is applied selectively, or that the cost of proceedings is used to silence opponents. The same standard applies whichever side holds power. See [recognising lawfare and testing an allegation](../lawfare-correction-and-accountability/recognising-lawfare-and-testing-an-allegation.md).
+An unjust law can be an honest mistake. A perfectly sound law can be used to silence an opponent. Lawfare is a claim about how law is used, and it needs evidence of that use. The same standard applies whichever side holds power. See [recognising lawfare and testing an allegation](../lawfare-correction-and-accountability/recognising-lawfare-and-testing-an-allegation.md).
 
 ## Can officials be held accountable after a law changes?
 
-They can be held politically and professionally accountable, especially if they were shown a law's defect and went on causing harm. Criminal punishment is different. It should depend on the law at the time, except for acts recognised as criminal under general principles of law. See [accountability and redress after reform](../lawfare-correction-and-accountability/accountability-and-redress-after-reform.md).
+They can be held politically and professionally accountable, especially if they were shown a law's defect and went on causing harm. Criminal punishment is different. The act must already have been criminal when it was committed. That also applies to acts recognised as criminal under general principles of law. See [accountability and redress after reform](../lawfare-correction-and-accountability/accountability-and-redress-after-reform.md).
 
 ## What is the Natural Law Institute?
 

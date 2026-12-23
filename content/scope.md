@@ -10,7 +10,7 @@
 * **Punishment, remedies and justice:** Why one wrong can justify several responses, and the due process that makes any response fair.
 * **Lawfare, correction and accountability:** How to recognise lawfare, challenge an unsound law, escalate when reform is refused, and secure redress.
 * **The Natural Law Institute:** Its work on decidability and reciprocity, its constitutional proposals for the United States, and how they might apply elsewhere.
-* **Superintelligence.** What an engine of decidability can establish, how to test drafts and enforcement, how people can challenge evidence and [when P = NP might justify reconsidering earlier decisions](superintelligence-and-law/p-versus-np-and-earlier-decisions.md).
+* **Superintelligence.** What an engine of decidability can establish, how to test drafts and enforcement, how people can challenge evidence and [automated decisions](superintelligence-and-law/challenging-an-automated-decision.md), and [when P = NP might justify reconsidering earlier decisions](superintelligence-and-law/p-versus-np-and-earlier-decisions.md).
 * **Evidence and open questions:** How existing legal systems combine shared and local law, and what evidence can and cannot establish.
 * **Background:** A short history of legal ideas and traditions.
 * **Resources:** Connections to related topics, how to find and read the law, a glossary, and sources and further reading.

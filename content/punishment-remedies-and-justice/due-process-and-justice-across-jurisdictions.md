@@ -6,7 +6,7 @@ description: >-
 
 # Due process and justice across jurisdictions
 
-A just prohibition can still produce injustice if the accused cannot see or challenge the evidence, if the decision-maker is not independent, or if errors cannot be corrected. Article 14 of the International Covenant on Civil and Political Rights sets out widely accepted guarantees, including equality before the courts, a fair and public hearing by an independent tribunal and the presumption of innocence. Following an allegation from complaint to appeal shows where each safeguard matters.
+A just prohibition can still produce injustice if the accused cannot see or challenge the evidence, if the decision-maker is not independent, or if errors cannot be corrected. [Article 14 of the International Covenant on Civil and Political Rights](https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf#page=6) sets out widely accepted guarantees, including equality before the courts, a fair and public hearing by an independent tribunal and the presumption of innocence in criminal cases. Following an allegation from complaint to appeal shows where each safeguard matters.
 
 ## Who may bring a claim, and where?
 
@@ -14,9 +14,9 @@ A claim can be brought by the person harmed, by the state on the community's beh
 
 ## Evidence and burdens of proof
 
-The person who makes a claim must prove it. In criminal cases in common-law systems, the prosecution must prove guilt beyond reasonable doubt, because wrongly punishing an innocent person is treated as worse than wrongly acquitting a guilty one. In civil cases, the standard is usually the balance of probabilities. The accused must be able to see the evidence against them, test it and call their own.
+The person who makes a claim must usually prove it. In criminal cases in common-law systems, the prosecution must prove guilt beyond reasonable doubt, because wrongly punishing an innocent person is treated as worse than wrongly acquitting a guilty one. In civil cases, the standard is usually the balance of probabilities. The accused must be able to see the evidence against them, test it and call their own.
 
-Failures here can be devastating. In the United Kingdom, more than 900 sub-postmasters were prosecuted between 1999 and 2015 on the strength of shortfalls recorded by the Post Office's Horizon computer system, which was later shown to be unreliable. Courts in England and Wales presumed that computer records were reliable unless shown otherwise, which placed an almost impossible burden on the accused. Parliament quashed the convictions of most of those affected in 2024.
+Failures here can be devastating. In [Hamilton and others v Post Office](https://www.judiciary.uk/wp-content/uploads/2022/07/Hamilton-Others-v-Post-Office-summary-230421.pdf) in 2021, the Court of Appeal in England and Wales quashed 39 convictions that depended on the reliability of the Horizon computer system. The Post Office had failed to investigate and disclose problems that could explain apparent shortfalls. Three convictions stood because the cases did not depend on Horizon's reliability. In 2024 Parliament [quashed convictions meeting statutory conditions](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md#when-should-one-decision-cover-many-cases).
 
 ## Independent courts and a fair hearing
 
@@ -25,6 +25,14 @@ A fair hearing requires a decision-maker who is independent of the parties and o
 ## Cost and access to justice
 
 Rights that cannot be enforced are worth little. Legal fees, court fees and delay can put justice out of reach of ordinary people, while giving wealthy parties a weapon in the threat of costly proceedings. Legal aid, fixed costs, small claims procedures and protection against abusive litigation all help. The cost of proceedings is also one of the main tools of lawfare. See [recognising lawfare and testing an allegation](../lawfare-correction-and-accountability/recognising-lawfare-and-testing-an-allegation.md).
+
+Suppose a worker claims £800 in unpaid wages. They have a three in four chance of winning and, if they win, a one in two chance of collecting the money in full, with nothing otherwise. On average they would recover £800 × ¾ × ½ = £300. If fees, advice and time off work cost £400 whatever the outcome, even a worker who can afford to sue stands to lose £100 on average.
+
+Waiving a £100 filing fee brings the worker to break-even. Raising the chance of collection from half to three quarters instead brings the expected receipt to £450, leaving £50 after costs. Neither helps someone who cannot afford to wait until the hearing.
+
+In [the house sale](one-wrong-several-possible-responses.md#what-is-owed-to-the-victim), suppose the court awards £60,000 for repairs. The seller can pay £10,000 now and £500 a month after that. Even without interest or missed payments, collecting the remaining £50,000 takes 100 months. The house may need repairs this week.
+
+A guarantee fund could advance the balance and collect the instalments in the buyer's place. If the seller stops after 40 payments, the fund recovers £20,000. Those who financed it bear the remaining £30,000 and the cost of the advance. A guarantee has a stronger case where ordinary collection would come too late and insurance or direct help with urgent repairs would leave the buyer exposed.
 
 ## Appeals and correcting errors
 
@@ -38,7 +46,9 @@ More and more decisions about payments and entitlements are made or prompted by 
 * Who can hear a challenge, and do they have the power and information to overturn it?
 * How quickly can an error be reversed, and the person restored to their original position?
 
-Australia's Robodebt scheme, which from 2016 used income averaging to raise welfare debts automatically, failed all three. Recipients were expected to disprove debts the system had calculated, and a Royal Commission reported in 2023 that the scheme was neither fair nor legal. In the Netherlands, thousands of families were wrongly accused of childcare benefit fraud, partly through automated risk profiling, and the government resigned over the scandal in January 2021.
+Australia's Robodebt scheme used income averaging to raise welfare debts. Recipients were expected to disprove debts the system had calculated, and a [Royal Commission](https://robodebt.royalcommission.gov.au/publications/report) reported in 2023 that the scheme was neither fair nor legal. [Challenging an automated decision](../superintelligence-and-law/challenging-an-automated-decision.md) shows how the same total earnings can support two different conclusions about a debt.
+
+People may also need to challenge why they were singled out for investigation. In the Netherlands the [data protection authority](https://autoriteitpersoonsgegevens.nl/en/current/methods-used-by-dutch-tax-administration-unlawful-and-discriminatory) found that the tax administration unlawfully used the nationality of childcare benefit applicants to flag applications as risky.
 
 The same questions apply to decisions taken by code on Web3 networks, such as a payment withheld by a smart contract. The [Money](https://money.economy2.org) documentation explains how such networks operate.
 

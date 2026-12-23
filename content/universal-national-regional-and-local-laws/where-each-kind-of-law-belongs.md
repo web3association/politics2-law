@@ -1,12 +1,12 @@
 ---
 description: >-
   Where each main area of law belongs, separating the prohibition of a wrong
-  from the response to it, with a rough split of statute law by level.
+  from the response to it, with an illustrative split of nine titles of the US Code.
 ---
 
 # Where each kind of law belongs
 
-This page applies the tests in [how to choose the right level](how-to-choose-the-right-level.md) to the main areas of law. Very little law needs to be the same everywhere. The prohibitions on a handful of grave wrongs, and a few minimum standards for how any response to them is handled, make up the universal part. Matters that need one answer across a whole country, such as defence, the currency and the rules of a common market, belong at national level. Most of the rest, including public services, policing, criminal procedure and sentencing, belongs to regions, and decisions whose effects stay within a community belong to localities. In some areas, such as health and drugs, a decision can be shared: the nation sets the process and the guidance, and each region chooses its own approach within them. Applied to the US federal statute book, these principles would keep about half of it at national level and move most of the rest to regions. Across a whole legal system, roughly half to two-thirds of statute law would sit at regional level.
+This page applies the tests in [how to choose the right level](how-to-choose-the-right-level.md) to the main areas of law. Very little law needs to be the same everywhere. The prohibitions on a handful of grave wrongs, and a few minimum standards for how any response to them is handled, make up the universal part. Matters that need one answer across a whole country, such as defence, the currency and the rules of a common market, belong at national level. Most of the rest, including public services, policing, criminal procedure and sentencing, belongs to regions, and decisions whose effects stay within a community belong to localities. In some areas, such as health and drugs, a decision can be shared: the nation sets the process and the guidance, and each region chooses its own approach within them.
 
 ## Prohibitions and responses
 
@@ -23,13 +23,15 @@ The universal level adds only minimum standards that any response must meet: a f
 | Regional  | Most public services, and the response to wrongs                                                | Policing, criminal procedure and sentencing, health, education, welfare, much family and property law, planning frameworks, land value tax |
 | Local     | Decisions whose effects stay within a community                                                 | Bylaws, individual planning decisions, licensing, local services, the language of local schools, membership of local communities           |
 
+Universal describes who is protected. A local court can uphold a universal protection and a national legislature can violate one.
+
 ## The rule and the response, area by area
 
 | Area                                                        | Where the rule is set                                                                                   | Where the response and detail are set                                                 |
 | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
 | Murder and assault                                          | Universal prohibition                                                                                   | Regional procedure, sentencing and victim support, within universal minimum standards |
 | Theft and fraud                                             | Universal prohibition                                                                                   | Regional procedure, sentencing and restitution                                        |
-| Enslavement and torture                                     | Universal prohibition                                                                                   | Regional prosecution, with national and international courts as a backstop            |
+| Enslavement and torture                                     | Universal prohibition                                                                                   | Regional prosecution, with wider review where a court has jurisdiction               |
 | Road rules                                                  | National convention                                                                                     | Regional enforcement and penalties                                                    |
 | Weights, measures and product standards                     | National or international convention                                                                    | National regulators                                                                   |
 | Contracts and trade between regions                         | National rules for a common market                                                                      | Regional courts                                                                       |
@@ -76,7 +78,7 @@ The universal level holds the prohibitions examined in [which laws could apply e
 
 ## A rough split by level
 
-The same principles can be applied to existing law. The United States Code collects the general and permanent federal statutes in numbered titles, and word counts published with a study of its complexity give the size of each title in 2010: about 13.8 million words across 49 titles. Each title, or part of a title, can be assigned to the level the principles above would give it. The largest titles, and the titles on crimes and the courts, are shown below.
+The same principles can be applied to existing law. The United States Code collects the general and permanent federal statutes in numbered titles, and word counts published with a study of its complexity give the size of each title in 2010: about 13.8 million words across 49 titles. The first percentage in each row is the title's share of the Code. The others illustrate how its provisions might be divided if, for example, defence stayed national and regions took responsibility for much of health and education.
 
 | Title | Subject                          | Share of the Code | Universal | National | Regional | Local |
 | ----- | -------------------------------- | ----------------- | --------- | -------- | -------- | ----- |
@@ -90,24 +92,19 @@ The same principles can be applied to existing law. The United States Code colle
 | 18    | Crimes and Criminal Procedure    | 2.1%              | 5%        | 35%      | 60%      | –     |
 | 28    | Judiciary and Judicial Procedure | 1.1%              | 5%        | 45%      | 50%      | –     |
 
-Weighted by words, the whole federal code divides as follows:
+The nine titles account for 7,972,032 of the Code's 13,817,107 words. Multiplying each [word count](https://github.com/mjbommar/us-code-complexity/blob/35c1953fb1fbb72eac28f860bd73a75376806c7f/results/table_title_text_size.csv) by the share assigned to each level gives the following split across those nine titles.
 
-| Level     | Share of today's federal statute law |
-| --------- | ------------------------------------ |
-| Universal | 0.2%                                 |
-| National  | 52%                                  |
-| Regional  | 40%                                  |
-| Local     | 8%                                   |
+| Level     | Share of these nine titles by word count |
+| --------- | ---------------------------------------- |
+| Universal | 0.3%                                     |
+| National  | 34.6%                                    |
+| Regional  | 53.6%                                    |
+| Local     | 11.5%                                    |
 
-The divisions within titles that mix several kinds of law are judgements. Moving a fifth of each mixed title's text up or down a level puts the national share between about 47% and 60%. The universal share stays tiny however the titles are divided, because only the prohibitions themselves sit there, while their enforcement sits with the regions.
+The divisions within titles that mix several kinds of law are judgements. For example, assigning 15% of Title 42 to the national level gives 0.15 × 2,732,251, or about 409,838 words. The national total across the nine titles is about 2,761,859 words. For half the whole Code to remain national, about 71% of the remaining 5,845,075 words would have to belong there.
 
-The federal code is only one layer. In the United States each state has its own statute book, which deals mostly with regional matters, and towns and counties add their own ordinances. If a state's statute book is roughly as large as the federal code, the law that applies in any one place would divide roughly as follows:
+The federal code is only one layer. In the United States each state has its own statute book, which deals mostly with regional matters, and towns and counties add their own ordinances. A count of a defined sample across all three, with at least two people classifying each provision independently, could give a better estimate.
 
-* **Universal:** well under 1%.
-* **National:** roughly a fifth to a third.
-* **Regional:** roughly half to two-thirds.
-* **Local:** roughly a tenth, although local bodies take far more individual decisions than their share of statute law suggests.
-
-These figures are an estimate rather than a measurement. A count of a defined sample, with at least two people classifying each provision independently, could narrow them.
+Even a complete count would tell us little about who holds power. A universal protection stated once can govern every title. Transferring a single power of veto may give a region more freedom than transferring thousands of pages of reporting duties.
 
 The word counts come from the [data](https://github.com/mjbommar/us-code-complexity) published with [Measuring the complexity of the law: the United States Code](https://link.springer.com/article/10.1007/s10506-014-9160-8) (2014), by Daniel Martin Katz and Michael J. Bommarito II.

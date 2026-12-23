@@ -34,14 +34,14 @@ Many forms of property are limited in time by design.
 
 | Right                                        | How long it lasts                                                                                |
 | -------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| Patent                                       | At least 20 years from filing, the minimum set by the World Trade Organization's TRIPS Agreement |
-| Copyright                                    | The author's life plus 70 years in the United Kingdom, the European Union and the United States  |
-| Lease                                        | The agreed term, after which possession returns to the owner                                     |
-| Interests under a trust in England and Wales | They must take effect within 125 years, under the Perpetuities and Accumulations Act 2009        |
+| Patent                                       | At least 20 years from filing must be available under [Article 33 of the TRIPS Agreement](https://www.wto.org/english/docs_e/legal_e/27-trips_04c_e.htm) |
+| Copyright                                    | For many literary works, the author's life plus 70 years in the United Kingdom, the European Union and the United States |
+| Lease                                        | The agreed term, subject to any [right to remain](https://www.gov.uk/leasehold-property/extending-changing-or-ending-a-lease) or renew |
+| Interests under a trust in England and Wales | The [125-year rule](https://www.legislation.gov.uk/ukpga/2009/18/notes/data.htm?view=plain) limits how late certain future entitlements can become fixed. It does not end every trust after 125 years. |
 | Company share                                | No limit, unless the company's rules make it redeemable                                          |
 | Freehold land                                | No limit, although it remains subject to tax, planning control and compulsory purchase           |
 
-The reasons are old ones. Patents and copyright reward creation for long enough to encourage it, then let the work pass to everyone. The rule against perpetuities, developed by English courts from the seventeenth century, stops people controlling property from the grave indefinitely. Contributionism's proposal that rights earned by contribution should expire follows the same logic. It extends to company shares a limit that law already applies to inventions, creative works and trusts.
+The reasons are old ones. Patents and copyright reward creation for long enough to encourage it, then let the work pass to everyone. The rule against perpetuities, developed by English courts from the seventeenth century, stops people controlling property from the grave indefinitely. Contributionism's proposal that rights earned by contribution should expire follows the same logic. The analogy leaves open which rights should expire and when. A contributor's right to vote could end on leaving while a right to payment for work already done continues.
 
 ## Limits on use
 
@@ -54,8 +54,8 @@ The same separation appears in compensation law. When public bodies in England b
 Constitutions and human rights treaties protect property, but they treat taking it, regulating it and taxing it differently.
 
 * **Taking.** The Fifth Amendment to the US Constitution forbids taking private property for public use without just compensation. Article 1 of Protocol No. 1 to the European Convention on Human Rights allows a state to deprive someone of their possessions only in the public interest and under the law. The European Court of Human Rights has held that compensation must normally be reasonably related to the property's value, though not always its full market value (James v United Kingdom, 1986).
-* **Regulation.** A rule that limits use is generally not a taking, but one that removes all economic use can be. In Lucas v South Carolina Coastal Council (1992) the US Supreme Court held that a ban on building, which left two beachfront lots without economic value, was a taking that required compensation unless the use was already forbidden by background principles of property law.
-* **Taxation.** Article 1 of Protocol No. 1 expressly preserves the right of states to secure the payment of taxes, and courts give legislatures a wide margin in deciding what to tax. A tax is vulnerable only when it is so heavy or arbitrary that it amounts to confiscation. In N.K.M. v Hungary (2013) the European Court of Human Rights found that a 98% tax on part of a civil servant's severance pay went too far.
+* **Regulation.** A rule that limits use is generally not a taking, but one that removes all economic use can be. In Lucas v South Carolina Coastal Council (1992) the US Supreme Court held that a ban on building, which left two beachfront lots without economic value, was a taking that required compensation unless the use was already forbidden by background principles of property or nuisance law.
+* **Taxation.** Article 1 of Protocol No. 1 expressly preserves the right of states to secure the payment of taxes, and courts give legislatures a wide margin in deciding what to tax. A tax authorised by domestic law can still impose a [disproportionate burden](https://ks.echr.coe.int/documents/d/echr-ks/guide_art_1_protocol_1_eng#page=77). In [N.K.M. v Hungary](https://hudoc.echr.coe.int/eng?i=001-119704) (2013) the European Court of Human Rights found that a 98% tax on part of a civil servant's severance pay went too far in the circumstances. The ruling set no general maximum rate.
 
 For a land value tax, the legal questions are therefore about valuation, uniformity and appeals rather than whether the state may tax land at all. In several US states, constitutional rules requiring property to be taxed uniformly have meant that taxing land and buildings at different rates needed specific legislation or a constitutional amendment.
 
@@ -71,6 +71,6 @@ Which approach to take is a national choice. Rules on who may buy land are lawfu
 
 ## What this means for the related reforms
 
-* **A land value tax** taxes one part of the bundle, the rental value of a location, and leaves possession, use and transfer with the owner. In law it is a tax, not a taking, and its fairness depends on valuation and appeals.
-* **Time-limited rights for contributors** follow the pattern of patents, copyright and the rule against perpetuities. Organisations that adopt them from the start raise no legal difficulty. Applying them to shares that already exist would raise the questions in [changing the rules fairly](../deciding-laws/changing-the-rules-fairly.md).
+* **A land value tax** taxes one part of the bundle, the rental value of a location, and leaves possession, use and transfer with the owner. Its fairness depends on valuation, the burden on the owner and the right to appeal.
+* **Time-limited rights for contributors** follow the pattern of patents, copyright and the rule against perpetuities. Even a new organisation must check which rights it can limit. In the UK, for example, a public limited company can issue [redeemable shares](https://www.legislation.gov.uk/ukpga/2006/46/section/684) only if its articles allow it. Applying time limits to shares that already exist would raise the questions in [changing the rules fairly](../deciding-laws/changing-the-rules-fairly.md).
 * **Restrictions on who may buy land** are a national choice, limited by treaty obligations and by the protection of property already held.
