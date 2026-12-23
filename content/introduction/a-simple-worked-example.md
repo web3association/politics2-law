@@ -26,21 +26,21 @@ Both communities prohibit murder, assault, theft and fraud, and both accept the 
 * Who may vote in local elections and stand for local office.
 * Local taxes on land.
 
-None of these choices imposes a cost on the other community. Each community bears the consequences of its own decisions.
+Suppose for now that none of these choices imposes a cost on the other community. Each community bears the consequences of its own decisions.
 
 ## A house sale across the boundary
 
-A seller in Brennan knows that their house has serious subsidence. The seller fills the cracks, repaints the walls and tells the buyer, a resident of Ashford, that the house has no structural problems. Six months after the sale, the buyer finds the defect. Repairs will cost £60,000.
+A seller in Brennan knows that their house has serious subsidence. The seller fills the cracks, repaints the walls and tells the buyer, a resident of Ashford, that the house has no structural problems. The buyer pays £300,000. Six months after the sale, the buyer finds the defect. Repairs will cost £60,000.
 
 ## Who hears the case, what must be proved and what puts it right
 
 Three separate questions arise.
 
 * **Who hears it?** The sale took place in Brennan, so Brennan's courts, or the national courts that hear disputes between communities, have the strongest claim. Either way, the buyer is entitled to the same protection against fraud as a Brennan resident.
-* **What must be proved?** In most common-law systems, such as England and Wales, a buyer suing for deceit must show that the seller made a false statement, knew it was false, intended the buyer to rely on it, and that the buyer did rely on it and lost money. The buyer has to prove this on the balance of probabilities. A prosecutor bringing a criminal charge must prove the seller's dishonesty beyond reasonable doubt.
-* **What puts it right?** Paying for the repairs, or undoing the sale, restores the buyer. A fine or a prison sentence marks the wrong and protects future buyers, but on its own it does not repay the buyer.
+* **What must be proved?** In this example Brennan requires a buyer suing for deceit to show that the seller made a false statement, knew it was false, intended the buyer to rely on it, and that the buyer did rely on it and lost money. The buyer has to prove this on the balance of probabilities. A prosecutor bringing a criminal charge must prove each element of the offence beyond reasonable doubt.
+* **What puts it right?** If the house was worth £255,000, the buyer overpaid by £45,000. Returning that sum leaves the buyer £15,000 short of the cost of repairs. A fine or a prison sentence may protect future buyers, but on its own it does not repay the buyer.
 
-Suppose Ashford's courts usually order compensation and a fine for a first fraud of this size, while Brennan's usually add a short prison sentence. Both recognise the same wrong, and both make the buyer whole. The difference in punishment is a local choice within a shared protection. See [one wrong, several possible responses](../punishment-remedies-and-justice/one-wrong-several-possible-responses.md).
+Suppose Ashford's courts usually order compensation and a fine for a first fraud of this size, while Brennan's usually add a short prison sentence. Both recognise the same wrong, and both order the seller to pay for the repairs. The difference in punishment is a local choice within a shared protection, but Brennan must still justify the additional loss of liberty. See [one wrong, several possible responses](../punishment-remedies-and-justice/one-wrong-several-possible-responses.md).
 
 ## A national majority imposes one language policy
 
@@ -50,7 +50,7 @@ Apply the same tests used for the fraud.
 
 * **Is there a harm the law prevents?** Brennan's language policy imposed no cost on Ashford. Ashford's residents were never required to use it.
 * **Would the majority accept the rule with the positions reversed?** If Brennan held the national majority and imposed its language on Ashford, Ashford would almost certainly object.
-* **Is there a narrower alternative?** A national requirement that every public service also be available in the national language would protect anyone who needs it, without closing Brennan's schools.
+* **Is there a narrower alternative?** A national requirement that every public service also be available in the national language would protect anyone who needs it, without closing Brennan's schools. For a visitor who needs to understand a court notice, a translation may be enough.
 
 The law fails each test. The vote shows what the majority prefers. It does not show that the majority is entitled to impose it.
 

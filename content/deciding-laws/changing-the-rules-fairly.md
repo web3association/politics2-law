@@ -6,22 +6,22 @@ description: >-
 
 # Changing the rules fairly: transition, expectations and compensation
 
-Every reform changes rules that someone has relied on. A land value tax changes the return on land that owners bought at prices set under the old rules. Replacing taxes on work changes the plans of workers and savers. A holding charge on money changes the cost of keeping savings in cash. Converting a company to a contributionist structure changes what existing shareholders own. Changing citizenship rules changes who can belong. Law does not forbid any of these changes, but it does constrain how they are made. The sections below set out what people are entitled to rely on, the tools that make a transition fair, and how they apply to the reforms proposed in the related topics.
+Every reform changes rules that someone has relied on. A land value tax changes the return on land that owners bought at prices set under the old rules. Replacing taxes on work changes the plans of workers and savers. A holding charge on money changes the cost of keeping savings in cash. Converting a company to a contributionist structure changes what existing shareholders own. Changing citizenship rules changes who can belong. Whether a particular change is lawful depends on who has the power to make it and how it is made. The sections below set out what people are entitled to rely on, the tools that make a transition fair, and how they apply to the reforms proposed in the related topics.
 
 ## Looking forward and looking back
 
 A law that applies only from the day it takes effect is prospective. A law that changes the legal consequences of things already done is retrospective. The two are treated very differently.
 
 * **Criminal law.** No one may be punished for an act that was not a crime when it was done, or given a heavier penalty than applied at the time. This rule is close to absolute, and is discussed in [accountability and redress after reform](../lawfare-correction-and-accountability/accountability-and-redress-after-reform.md).
-* **Tax and civil law.** Retrospective change is allowed but disfavoured. In United States v. Carlton (1994) the US Supreme Court upheld a change to an estate tax deduction that applied retroactively for a little over a year, because the period was modest and Congress was correcting what it saw as a mistake. In National and Provincial Building Society v United Kingdom (1997) the European Court of Human Rights accepted retrospective legislation that stopped building societies using a technical defect in tax regulations to recover tax they had paid.
-* **Most reforms.** The ordinary case is prospective change. The new rule applies to future conduct, even though it affects the value of things people already own. A land value tax applies only to land held after it starts, but it lowers the price of land bought before it was announced.
+* **Tax and civil law.** Retrospective change can be lawful. In [United States v. Carlton](https://www.law.cornell.edu/supremecourt/text/512/26) (1994) the US Supreme Court upheld a change to an estate tax deduction that applied retroactively for a little over a year, because the period was modest and Congress was correcting what it saw as a mistake. In National and Provincial Building Society v United Kingdom (1997) the European Court of Human Rights accepted retrospective legislation that stopped building societies using a technical defect in tax regulations to recover tax they had paid.
+* **Most reforms.** The ordinary case is prospective change. The new rule applies to future conduct, even though it affects the value of things people already own. A new land value tax may apply only to land held after it starts, yet lower the price of land as soon as it is announced.
 
 ## What people are entitled to rely on
 
 No one has a right that the law will stay the same. Legislatures can change tax rates, planning rules and benefit levels, and the people who planned around the old rules generally have no legal claim. Three situations are different.
 
 * **A specific promise.** Where a public body makes a clear promise to a particular person or group, it may be unlawful to break it without an overriding reason. In R v North and East Devon Health Authority, ex parte Coughlan (1999), the English Court of Appeal held that a health authority which had promised severely disabled residents a "home for life" could not close their home, because breaking the promise was so unfair as to amount to an abuse of power. Lawyers call this a legitimate expectation.
-* **Property already held.** Rights a person already holds, such as land, shares or an accrued pension, are protected against being taken without compensation. Changing the rules for the future, including by taxing what people own, is generally not a taking. See [what ownership means in law](../understanding-law/what-ownership-means-in-law.md).
+* **Property already held.** Rights a person already holds, such as land, shares or an accrued pension, generally have stronger protection. Under the European Convention on Human Rights, taking property [normally requires compensation](https://ks.echr.coe.int/documents/d/echr-ks/guide_art_1_protocol_1_eng-pdf#page=42) reasonably related to its value. Changing the rules for the future, including by taxing what people own, is generally not a taking. See [what ownership means in law](../understanding-law/what-ownership-means-in-law.md).
 * **Status already granted.** Citizenship, permanent residence and licences already issued are protected against arbitrary withdrawal, and international law restricts the withdrawal of citizenship in particular. See [citizenship, membership and equal treatment in law](citizenship-membership-and-equal-treatment.md).
 
 ## Tools for a fair transition
@@ -37,6 +37,10 @@ When a reform changes rules that people relied on, several tools can spread the 
 | Caps and transitional relief | Limits how much any one bill can rise each year                            | Revaluations and tax shifts in which some bills would otherwise jump sharply                                              |
 | Choice                       | Makes the new arrangement available without forcing it on existing holders | Reforms to private arrangements, such as company structures, where the old form can continue alongside the new            |
 | Compensation                 | Pays for losses caused by the change                                       | Property taken, a specific promise broken, or a heavy loss concentrated on a small group                                  |
+
+Suppose a family can afford £400 of a new annual land tax of £1,200. Phasing in the tax at £400, £800 and £1,200 solves the problem for a year if their income stays the same. Alternatively, the council could charge the full £1,200 from the start and defer £800 each year. The family can stay in their home, but the council has to find the money in the meantime.
+
+After three years the family owes £2,400 before interest. If the mortgage and costs are paid first and the sale leaves only £1,000, who bears the £1,400 shortfall? Deferral suits a household with enough equity to repay the debt. Where even a sale would leave the family in debt, hardship relief may be fairer.
 
 ## Who should bear the cost of change?
 
@@ -65,4 +69,4 @@ A new register might require stronger evidence for future transfers. Applying th
 
 ## Where nations differ
 
-How much notice is enough, whether grandfathering should be allowed, and how much hardship relief to give are choices each nation makes in its own circumstances. The limits that apply everywhere are narrower: no retrospective punishment, no taking of property without fair compensation, and no withdrawal of status without due process.
+How much notice is enough, whether grandfathering should be allowed, and how much hardship relief to give are choices each nation makes in its own circumstances. The limits that should apply everywhere are narrower: no retrospective punishment, no taking of property without fair compensation, and no withdrawal of status without due process.

@@ -21,6 +21,8 @@ Take the [proposed rule near parliament](../deciding-laws/reasoned-law-making-in
 | Conflicting rules | An applicable protection for peaceful assembly appears to bar the proposed restriction | Identify which rule prevails and who may settle the conflict |
 | Discretion remains | Both sides agree on a short delay and disagree on whether it was serious | Give reasons under the authorised test or redraft it |
 
+Even the first answer depends on what the law means by distance. A gathering 600 metres from the gate might be only 400 metres from the boundary. Two services could agree on every measurement and apply different rules.
+
 ## Would P = NP settle the disagreement?
 
 Suppose organisers supply a list of possible routes and times for a demonstration. The council lists the entrances that must stay open and how to check access. If checking any proposed schedule is efficient, P = NP would put the question of whether a suitable schedule exists in the same mathematical class of efficiently solvable problems. A practical method could help organisers challenge the claim that a blanket ban is necessary.

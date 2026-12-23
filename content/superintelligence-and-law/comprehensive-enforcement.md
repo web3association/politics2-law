@@ -12,6 +12,12 @@ Imagine 10,000 minor breaches in a year. Acting on one in a hundred produces 100
 
 Consistent treatment may protect an unpopular group previously singled out. It can also penalise everyone for harmless delays that officials once overlooked. Some people will stop attending gatherings rather than risk a fine. Falling case numbers could reflect that loss of freedom.
 
+## What if detection is imperfect?
+
+Suppose 100 of the 10,000 people passing an entrance obstruct it. A system detects 90% of the obstructions and wrongly identifies 1% of the other 9,900 people. It gives 90 correct warnings and 99 false ones. Most of its warnings are wrong.
+
+At two minutes per check, the 189 warnings take six hours and eighteen minutes to review. Could a steward keep the entrance clear in that time without identifying everyone who passed through it?
+
 ## Try a narrower duty first
 
 For access to parliament, compare a ban on lingering with a duty to clear an obstructed route after a reasonable request. Make allowances for people who cannot readily move. Compare a request, an order to restore access and a penalty for repeated deliberate obstruction. If the existing remedy already restores access, repeal the redundant clause.

@@ -76,7 +76,7 @@ Made most development in England and Wales subject to planning permission, separ
 
 [**Perpetuities and Accumulations Act 2009**](https://www.legislation.gov.uk/ukpga/2009/18/contents) **(2009), UK Parliament**
 
-Sets a single perpetuity period of 125 years for trusts and similar interests in England and Wales. Read with Article 33 of the [TRIPS Agreement](https://www.wto.org/english/docs_e/legal_e/27-trips_04c_e.htm) (1994), which sets a minimum patent term of 20 years. Both show law limiting property rights in time, as discussed in [what ownership means in law](../understanding-law/what-ownership-means-in-law.md).
+Limits how late certain future rights to property can become fixed in England and Wales. The 125-year period applies to interests covered by the rule. It does not make every trust expire after 125 years. Read with Article 33 of the [TRIPS Agreement](https://www.wto.org/english/docs_e/legal_e/27-trips_04c_e.htm) (1994), which sets a minimum patent term of 20 years. Both show law limiting property rights in time, as discussed in [what ownership means in law](../understanding-law/what-ownership-means-in-law.md).
 
 [**Federal Act on the Acquisition of Immovable Property in Switzerland by Foreign Non-Residents**](https://www.bj.admin.ch/en/legal-basis-lex-koller) **(1983), Swiss Confederation**
 
@@ -86,7 +86,7 @@ Known as Lex Koller, it restricts the purchase of residential property in Switze
 
 [**Convention on the Reduction of Statelessness**](https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-reduction-statelessness) **(1961), United Nations**
 
-Requires the states that are party to it to grant nationality to people born on their territory who would otherwise be stateless, and limits deprivation of nationality that would leave someone stateless. Read with the Council of Europe's [European Convention on Nationality](https://www.coe.int/en/web/conventions/full-list?module=treaty-detail\&treatynum=166) (1997), which lists the grounds on which nationality may be withdrawn. Both are used in [citizenship, membership and equal treatment in law](../deciding-laws/citizenship-membership-and-equal-treatment.md).
+Requires the states that are party to it to grant nationality, either at birth or on application subject to specified conditions, to people born on their territory who would otherwise be stateless, and limits deprivation of nationality that would leave someone stateless. Read with the Council of Europe's [European Convention on Nationality](https://www.coe.int/en/web/conventions/full-list?module=treaty-detail\&treatynum=166) (1997), which lists the grounds on which nationality may be withdrawn. Both are used in [citizenship, membership and equal treatment in law](../deciding-laws/citizenship-membership-and-equal-treatment.md).
 
 [**International Convention on the Elimination of All Forms of Racial Discrimination**](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-convention-elimination-all-forms-racial) **(1965), United Nations**
 
@@ -94,11 +94,11 @@ Article 1 excludes distinctions between citizens and non-citizens from the defin
 
 [**Biao v. Denmark**](https://hudoc.echr.coe.int/eng?i=001-163115) **(2016), European Court of Human Rights**
 
-The Grand Chamber found that a family reunification rule favouring people who had been Danish citizens for 28 years discriminated indirectly against citizens who naturalised later in life. Read with the EU Court of Justice's judgment in [Tjebbes](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0221) (2019) on proportionality in the loss of nationality. Both are used in [citizenship, membership and equal treatment in law](../deciding-laws/citizenship-membership-and-equal-treatment.md).
+The Grand Chamber found that a family reunification rule favouring people who had been Danish citizens for 28 years amounted to indirect discrimination on grounds of ethnic origin. Read with the EU Court of Justice's judgment in [Tjebbes](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0221) (2019) on proportionality in the loss of nationality. Both are used in [citizenship, membership and equal treatment in law](../deciding-laws/citizenship-membership-and-equal-treatment.md).
 
 [**Equality Act 2010, Schedule 16**](https://www.legislation.gov.uk/ukpga/2010/15/schedule/16) **(2010), UK Parliament**
 
-Lets private associations restrict membership to people who share a protected characteristic other than colour. Used in [citizenship, membership and equal treatment in law](../deciding-laws/citizenship-membership-and-equal-treatment.md) to show where law draws the line between private association and public services.
+Lets certain private associations restrict membership to people who share a protected characteristic other than colour. Used in [citizenship, membership and equal treatment in law](../deciding-laws/citizenship-membership-and-equal-treatment.md) to show where law draws the line between private association and public services.
 
 ## Punishment and due process
 
@@ -108,15 +108,15 @@ The early case for punishment that is proportionate, certain and prompt, and aga
 
 [**Deterrence in the Twenty-First Century**](https://doi.org/10.1086/670398) **(2013), Daniel S. Nagin**
 
-A review of the evidence that the certainty of being caught deters more than the severity of the penalty. Read with the US National Research Council's report [The Growth of Incarceration in the United States](https://nap.nationalacademies.org/catalog/18613/the-growth-of-incarceration-in-the-united-states-exploring-causes) (2014), which reviews the causes and consequences of high imprisonment rates. Both are used in [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-can-establish.md). Published in Crime and Justice.
+Finds more consistent evidence of deterrence from the chance of being caught than from the severity of the penalty. Read with the US National Research Council's report [The Growth of Incarceration in the United States](https://nap.nationalacademies.org/catalog/18613/the-growth-of-incarceration-in-the-united-states-exploring-causes) (2014), which reviews the causes and consequences of high imprisonment rates. Both are used in [what the evidence establishes and what remains uncertain](../evidence-and-open-questions/what-the-evidence-can-establish.md). Published in Crime and Justice.
 
 [**Restorative Justice Conferencing**](https://doi.org/10.4073/csr.2013.12) **(2013), Heather Strang, Lawrence W. Sherman and others**
 
-A Campbell Collaboration systematic review of conferences in which offenders meet their victims. It finds higher victim satisfaction and modest reductions in reoffending compared with conventional prosecution alone.
+A Campbell Collaboration systematic review of conferences in which offenders meet their victims. Where both parties were willing to meet, it found higher victim satisfaction and modest reductions in reoffending compared with ordinary proceedings alone.
 
 [**International Covenant on Civil and Political Rights**](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights) **(1966), United Nations**
 
-Article 14 sets out the guarantees of a fair trial, and Article 15 the rule against retrospective criminal law, with its exception for acts that were criminal under the general principles of law. Both apply in [due process and justice across jurisdictions](../punishment-remedies-and-justice/due-process-and-justice-across-jurisdictions.md) and [accountability and redress after reform](../lawfare-correction-and-accountability/accountability-and-redress-after-reform.md).
+Article 14 sets out the guarantees of a fair trial, and Article 15 the rule against retrospective criminal law. Under Article 15(2) the question is whether general principles of law recognised by the community of nations made the act criminal at the time. Both apply in [due process and justice across jurisdictions](../punishment-remedies-and-justice/due-process-and-justice-across-jurisdictions.md) and [accountability and redress after reform](../lawfare-correction-and-accountability/accountability-and-redress-after-reform.md).
 
 [**Report of the Royal Commission into the Robodebt Scheme**](https://robodebt.royalcommission.gov.au/publications/report) **(2023), Royal Commission into the Robodebt Scheme**
 
@@ -126,7 +126,7 @@ A detailed account of how an automated scheme for recovering welfare debts in Au
 
 [**Vienna Convention on the Law of Treaties**](https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf) **(1969), United Nations**
 
-The law of treaties. Article 27 provides that a state may not rely on its domestic law to justify failing to perform a treaty, and Article 53 makes void any treaty that conflicts with a peremptory norm. Used in [international law, constitutions and domestic law](../understanding-law/international-law-constitutions-and-domestic-law.md).
+The law of treaties. Article 27 provides that a state may not rely on its domestic law to justify failing to perform a treaty, and Article 53 makes a treaty void if it conflicts with a peremptory norm at the time it is concluded. Used in [international law, constitutions and domestic law](../understanding-law/international-law-constitutions-and-domestic-law.md).
 
 [**Charter of the United Nations**](https://www.un.org/en/about-us/un-charter/full-text) **(1945), United Nations**
 
@@ -134,13 +134,13 @@ The founding treaty of the United Nations. Read with the [Universal Declaration 
 
 [**Principles of International Law Recognized in the Charter of the Nürnberg Tribunal**](https://legal.un.org/ilc/texts/instruments/english/draft_articles/7_1_1950.pdf) **(1950), International Law Commission**
 
-Sets out that acting under domestic law or on superior orders does not relieve a person of responsibility for crimes under international law. Discussed in [accountability and redress after reform](../lawfare-correction-and-accountability/accountability-and-redress-after-reform.md) and [a short history of legal ideas and traditions](../background/a-short-history-of-legal-ideas-and-traditions.md).
+The absence of a penalty in domestic law does not relieve a person of responsibility for a crime under international law. Under Principle IV, following orders is no defence where the person had a moral choice. Discussed in [accountability and redress after reform](../lawfare-correction-and-accountability/accountability-and-redress-after-reform.md) and [a short history of legal ideas and traditions](../background/a-short-history-of-legal-ideas-and-traditions.md).
 
 ## Universal and local law
 
 [**Measuring the complexity of the law: the United States Code**](https://link.springer.com/article/10.1007/s10506-014-9160-8) **(2014), Daniel Martin Katz and Michael J. Bommarito II**
 
-Measures the size, structure and language of each title of the US Code. Its published [word counts by title](https://github.com/mjbommar/us-code-complexity) are the basis of the rough split in [where each kind of law belongs](../universal-national-regional-and-local-laws/where-each-kind-of-law-belongs.md). Published in Artificial Intelligence and Law.
+Measures the size, structure and language of each title of the US Code. The authors' published [word counts by title](https://github.com/mjbommar/us-code-complexity/blob/35c1953fb1fbb72eac28f860bd73a75376806c7f/results/table_title_text_size.csv) are the basis of the illustration in [where each kind of law belongs](../universal-national-regional-and-local-laws/where-each-kind-of-law-belongs.md). Published in Artificial Intelligence and Law.
 
 [**New State Ice Co. v. Liebmann**](https://www.law.cornell.edu/supremecourt/text/285/262) **(1932), US Supreme Court**
 

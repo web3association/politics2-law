@@ -8,6 +8,8 @@ description: >-
 
 Lawfare is the use of law and legal process as a weapon against opponents rather than as a means of justice. It is a serious charge, and because it is easily made, it needs to be tested as carefully as the laws it criticises.
 
+A critic guilty of fraud can also be a victim of lawfare. Suppose a minister directs prosecutors to pursue the critic while officials shelve identical complaints against allies. Proof of the fraud tells us little about why the minister intervened. Equally, an honest mistake can lead to an unjust prosecution without anyone intending to silence a critic.
+
 ## What does lawfare mean?
 
 The term was popularised in 2001 by Charles Dunlap, a US Air Force lawyer, to describe the use of law as a weapon in armed conflict. It is now used more widely for the use of legal rules and proceedings to defeat political opponents, silence critics or suppress a particular people. In that wider sense, lawfare can work through the content of a law, through the way it is enforced, or through the cost of the proceedings themselves.
@@ -16,7 +18,7 @@ The term was popularised in 2001 by Charles Dunlap, a US Air Force lawyer, to de
 
 An allegation of lawfare usually combines three different claims, and each needs its own evidence:
 
-1. **The law is unjust.** The law itself fails the tests of a good law. The evidence is its text, its stated purpose and an analysis showing that it does not follow from a universal principle, fails the reversed-positions test or has a narrower alternative.
+1. **The law is unjust.** The law itself fails the tests of a good law. The evidence is its text, its stated purpose and an analysis showing that it presents a preference as a universal principle, fails the reversed-positions test or has an equally effective narrower alternative.
 2. **The law is applied selectively.** The law may be sound, but officials enforce it against one side and not the other. The evidence is comparable cases treated differently, such as similar conduct by people with different views leading to different outcomes.
 3. **The proceedings are the punishment.** Even without a conviction, the cost, delay and stress of investigation and trial silence the target. The evidence is a pattern of proceedings that rarely succeed but are brought again and again against the same people or views.
 
@@ -36,6 +38,8 @@ A particular concern in many Western countries is liberal-leaning laws that pres
 
 Each can be tested. Does the law protect a universal interest, such as freedom from violence or fraud, or a preference? Would its supporters accept the same law if their opponents decided what counts as offensive or harmful? Is there a narrower rule, such as a prohibition on threats and incitement to violence, that would protect the universal interest without restricting peaceful advocacy? A law that fails these tests and is used to suppress dissenting views is a strong candidate for lawfare.
 
+A private debating society can reasonably require its members to share its aims. An association that alone controls entry to an occupation can also deny someone a livelihood. A separate route to qualification might protect both freedoms. If that route exists only on paper, the case for an equal right of entry is stronger.
+
 ## The same test reversed
 
 The same standard must apply when the positions are reversed. Suppose a nationalist government restricts liberal advocacy: it bans organisations that campaign for open immigration, or prosecutes speech that criticises the nation's founding people. The same three questions apply, and such laws would fail them for the same reasons. A test that condemns only the other side's laws is not a test.
@@ -47,6 +51,10 @@ Speech, protest and association deserve particular attention, because they are h
 ## Comparing like cases across political viewpoints
 
 Selective enforcement is best shown by comparison. Gather cases in which people with different views did similar things, such as holding a demonstration, publishing a comment or organising a group, and compare how the authorities responded: whether they investigated, arrested, charged and convicted, and how long each stage took. Consistent differences that track viewpoint and cannot be explained by differences in conduct are evidence of selective enforcement.
+
+Suppose observers record 20 obstructions of [the entrance to parliament](../deciding-laws/reasoned-law-making-in-practice.md) by each of two campaigns. Eight incidents lead to charges against the first campaign's supporters and two against the second's. But in the first campaign 16 obstructions continued after a request to move, compared with four in the second. If all the charges arose from continuing obstructions, each campaign faced charges in half of those cases.
+
+Now suppose the police let one side finish speaking and ordered the other to move at once. Comparing only those who refused to move would conceal the very difference we were looking for.
 
 ## What evidence would change the assessment?
 

@@ -52,6 +52,8 @@ Take the house-sale fraud from [the worked example](../introduction/a-simple-wor
 
 The answer, that the seller imposed a cost through false testimony and owes restitution, matches the conventional result. The method's distinctive claim is that the same procedure can decide far harder cases, including whether a law itself imposes costs on one group for the benefit of another.
 
+Now suppose neither party could have discovered the defect. One buyer might pay more for a guarantee. Another might prefer a lower price and bear the risk. Both bargains could be reciprocal. If the parties said nothing about the risk, what principle tells us which bargain the law should presume?
+
 ## Criticisms and open questions
 
 * **Completeness.** Critics doubt that every legal question can be made fully decidable, because applying any rule to new facts involves some judgement.

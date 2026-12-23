@@ -6,7 +6,9 @@ description: >-
 
 # Challenging a law and securing reform
 
-Showing that a law is unsound is only the first step. Securing a better law requires a credible challenge, a better alternative, and pressure applied in the right order. The steps below run from the least to the most escalated.
+Showing that a law is unsound is only the first step. Securing a better law requires a credible challenge, a better alternative, and pressure applied in the right order.
+
+Relief for one person may leave an unjust law in force. Repeal may come too late for the person who challenged it. Suppose the police ban a [demonstration outside parliament](../deciding-laws/reasoned-law-making-in-practice.md) on Tuesday, two days before the vote it seeks to influence. Who can lift the ban before Thursday?
 
 ## Document the harm and hear the justification
 
@@ -14,11 +16,13 @@ A credible challenge starts with the provision itself, quoted exactly, and the e
 
 ## Show where the law fails the tests
 
-Apply [the tests of a good law](../good-laws/what-makes-a-good-law.md) to the provision. State which test it fails and why: that it rests on a preference rather than a universal principle, that its supporters would reject it with the positions reversed, that it is vague, or that a narrower rule would protect the same interest.
+Apply [the tests of a good law](../good-laws/what-makes-a-good-law.md) to the provision. State which test it fails and why: that it presents a preference as a universal principle, that its supporters would reject it with the positions reversed, that it is vague, or that a narrower rule would protect the same interest.
 
 ## Draft a better rule
 
 Offer replacement wording that still protects any legitimate interest the law serves. A challenge that offers only repeal invites the reply that the harm will go unaddressed. A challenge that offers a narrower, clearer rule shifts the burden onto the law's defenders to explain why the alternative would not work.
+
+If the police relied on an outdated map, correcting the map may be enough. If the law requires a ban even where a safe route can be kept open, the law itself needs changing. Where existing powers already protect access, repeal alone may suffice.
 
 ## Present the reasoning and seek a response
 
@@ -26,7 +30,9 @@ Present the analysis and the alternative to the people responsible: the legislat
 
 ## Courts, legislatures, elections and petitions
 
-Where the law conflicts with a constitution or a binding treaty, a court challenge may be possible. Where it does not, reform depends on the legislature. Petitions, submissions to inquiries, campaigns and elections all put pressure on legislators. Referendums and citizens' initiatives, where they exist, let people propose changes directly.
+Where the law conflicts with a constitution or a binding treaty, a court challenge may be possible. A court may also be able to set aside a decision that exceeded the powers the law gave the police. An independent judge should be able to hear both sides before Thursday and allow the demonstration on terms that keep the entrance open.
+
+Where the statute itself needs changing, reform may depend on the legislature. Petitions, submissions to inquiries, campaigns and elections all put pressure on legislators. Referendums and citizens' initiatives, where they exist, let people propose changes directly.
 
 ## Local and regional jurisdictions
 
@@ -38,8 +44,8 @@ Lawful protest makes a grievance visible. Civil disobedience, the open and peace
 
 ## International review and pressure
 
-Where domestic remedies are exhausted, international routes may be available: complaints to human rights courts or treaty bodies, where the state has accepted their jurisdiction, and diplomatic or economic pressure from other states. International bodies cannot usually force a state to change its law, but adverse findings carry reputational and political weight.
+Where domestic remedies are exhausted, international routes may be available: complaints to human rights courts or treaty bodies, where the state has accepted their jurisdiction, and diplomatic or economic pressure from other states. Adverse findings carry reputational and political weight. Some are binding. Under [Article 46 of the European Convention on Human Rights](https://www.echr.coe.int/documents/d/echr/convention_eng#page=15), a state must comply with final judgments of the European Court of Human Rights in cases to which it is a party.
 
 ## When escalation is justified, and its limits
 
-Escalation should follow the order above, moving to a more forceful step only when the less forceful ones have been tried and have failed. Each step should be proportionate to the injustice of the law and the harm it causes. Throughout, the means used must respect the same universal protections the challenge seeks to restore. A campaign against an oppressive law that harms innocent people loses the argument it set out to win.
+Start with the least forceful step that can work in time. Waiting for a minister to reply should never cost someone the chance of a hearing. Each step should be proportionate to the injustice of the law and the harm it causes. Throughout, the means used must respect the same universal protections the challenge seeks to restore. A campaign against an oppressive law that harms innocent people loses the argument it set out to win.
