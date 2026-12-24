@@ -37,6 +37,6 @@ The result depends on who drew the map and which routes they allowed. A court mi
 
 ## Would complete principles settle everything?
 
-A complete ordering of protections could settle the conflict. A precise threshold could settle seriousness on agreed facts. That is a strong reason to make priorities explicit. It also moves the disagreement to the choice of ordering and threshold. Two implementations can reproduce the same omission.
+A complete ordering of protections could settle the conflict. A precise threshold could settle seriousness on agreed facts. That is a strong reason to make priorities explicit. It also moves the disagreement to the choice of ordering and threshold. New facts can still fall outside every category the drafters foresaw, which is why people disagree about [what happens when a rule runs out](../understanding-law/what-are-laws.md#what-happens-when-a-rule-runs-out). Two implementations can reproduce the same omission.
 
 Publish the premises and invite another reader to reproduce the answer and supply a counterexample. Compare the [rules as code approach](https://www.oecd.org/en/publications/cracking-the-code_3afe6ba5-en.html) with the authoritative wording. Keep a separate [test of reciprocity](testing-reciprocity.md) even where the calculation always agrees.

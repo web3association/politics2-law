@@ -1,7 +1,7 @@
 ---
 description: >-
-  Strong candidates for universal protection, the argument for each, and the
-  hard cases where definitions and evidence matter.
+  Strong candidates for universal protection, the claims people still contest
+  and the hard cases where definitions and evidence matter.
 ---
 
 # Which laws could apply everywhere?
@@ -25,6 +25,31 @@ These are the strongest candidates. They protect life and bodily integrity, on w
 ## Protection against dispossession and deception
 
 Theft and fraud follow closely. Widely differing legal systems recognise some form of property and some duty of honesty in exchange, because cooperation is impossible without them. The content of property rights varies more than the prohibition on killing does. Societies differ on who may own land, how it is transferred and what counts as abandonment. The core principle, that no one may take by force or deception what another is entitled to keep, is widely shared.
+
+## Protections that keep the others working
+
+A ban on violence is worth little to someone who is punished for a crime they did not commit, forbidden to say so or prevented from leaving. Three more protections follow from what the others need in order to work.
+
+* **A fair hearing.** Anyone may be accused wrongly. Punishing an innocent person inflicts the very harm the law was meant to prevent. Everyone accused therefore needs to know the accusation, to answer it and to have it decided by someone without a stake in the result.
+* **Freedom to criticise and organise peacefully.** Laws and officials make mistakes, and the people harmed are often the first to know. If they cannot say so, the mistake stays hidden and nobody can test whether the law is justified to them. The freedom covers argument, reporting and peaceful assembly. It does not cover fraud or threats.
+* **Freedom to leave.** Holding someone who has done nothing wrong is confinement, whoever does it. An accused person may be held for trial and a contagious person for as long as the danger lasts. A government that keeps people in because it would lose their labour or their taxes has no such reason.
+
+What everyone needs is the function. Communities can still choose between judges and juries, or decide how late a march may run. The [International Covenant on Civil and Political Rights](https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf) recognises all three, which is evidence of wide agreement rather than the reason for them.
+
+## Contested candidates
+
+Other claims have a serious case for being universal, although people disagree about what they require.
+
+| Candidate | The argument for it | What remains disputed |
+| --- | --- | --- |
+| Freedom of belief and private life | A belief or private act that harms nobody gives others nothing to prevent | What counts as harm, especially to children, and what may be done in shared spaces |
+| The means to live | Nobody can plan or act without food, shelter and basic care | Who must provide them, how much and at whose cost |
+| Equal treatment by public authority | Officials act with everyone's power, so each person can ask why they are treated worse than another | Which differences between people are relevant |
+| A say in the law | People bound by a law bear its consequences and are easily ignored without a vote | Whether [membership rules](../deciding-laws/citizenship-membership-and-equal-treatment.md) may exclude long-term residents |
+
+Take the means to live. The law will use force to stop a hungry person taking bread from a full warehouse. That person can ask what justifies the rule to them. "It belongs to someone else" only repeats the rule they are questioning. A guarantee that nobody is left without a lawful way to survive would give them an answer. It could take the form of work, money, food or access to land. The strongest claim is therefore to the result, and the method can vary.
+
+Freedom of belief comes closest to joining the settled list, because holding a belief cannot by itself harm anyone. The others depend more on how the detail is filled in. Treating that detail as settled would let one community impose its version on the rest in the name of universal principle. Calling the whole question local would let a community leave people without food or without a voice and owe them no reason. A community that rejects one of these claims should have to explain why to the people who go without.
 
 ## What makes a killing wrongful?
 

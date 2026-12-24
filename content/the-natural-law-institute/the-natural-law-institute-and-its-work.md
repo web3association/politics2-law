@@ -56,7 +56,7 @@ Now suppose neither party could have discovered the defect. One buyer might pay 
 
 ## Criticisms and open questions
 
-* **Completeness.** Critics doubt that every legal question can be made fully decidable, because applying any rule to new facts involves some judgement.
+* **Completeness.** Critics doubt that every legal question can be made fully decidable, because applying any rule to new facts [involves some judgement](../understanding-law/what-are-laws.md#what-happens-when-a-rule-runs-out).
 * **Availability.** Much of the work is unpublished, so outsiders cannot yet fully assess the method.
 * **Application.** It is not yet clear how its proposals would be adopted, or who would apply its tests in practice.
 

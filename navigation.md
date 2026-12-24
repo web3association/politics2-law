@@ -21,6 +21,7 @@
 
 * [First principles: harm, consent and reciprocity](content/good-laws/first-principles-harm-consent-and-reciprocity.md)
 * [What makes a good law?](content/good-laws/what-makes-a-good-law.md)
+* [Comparing ways to judge a law](content/good-laws/comparing-ways-to-judge-a-law.md)
 
 ## Deciding laws
 

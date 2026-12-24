@@ -39,12 +39,27 @@ Local and regional autonomy lets different communities make different choices wh
 
 * A local choice may not breach a universal protection, for anyone in the territory.
 * A local choice may not impose costs on other communities without their consent, such as polluting a shared river.
-* Residents who disagree must be free to leave and take their property with them.
+* Residents who disagree must be free to leave and take their property with them, and [leaving has to be a real choice](#when-is-leaving-a-real-choice).
 * Arrangements should be reviewable as preferences change.
 
 ## Minorities and dissenters within groups
 
 Protection against domination at national level can recreate domination at a smaller scale. A community that wins autonomy may itself suppress its own dissenters, converts or minorities. Dissenters within each community deserve the same attention as minorities nationwide. They keep every universal protection, they must be free to argue for change by peaceful means, and they must be free to leave without losing their property or rights. The [Nationalism](https://docs.nationalism.io) documentation makes the same point in its discussion of oppression, internal dissent and minority protection.
+
+## When is leaving a real choice?
+
+People often answer a dissenter by saying they are free to leave. That freedom may be worth very little. In 1748 [David Hume](https://davidhume.org/texts/empl2/oc) asked whether a poor worker who knows no foreign language and lives from day to day on small wages really chooses to stay. He compared them to someone carried aboard a ship while asleep, who is told that they accept the captain's authority because they could jump into the sea.
+
+Four things decide how real the choice is:
+
+* **Somewhere to go.** A right to leave helps only if another place will admit you. Communities within one country can be required to accept each other's residents. Between countries, admission usually depends on the consent of the place you hope to enter.
+* **What cannot be carried.** A fair price can replace a house. It cannot replace a language spoken by neighbours, a place of worship or a parent who will not move.
+* **The cost of moving.** A deposit, a van and a month without wages may be out of reach for the people with the strongest reasons to go.
+* **Children.** They did not choose the community and cannot leave it alone.
+
+The harder it is to leave, the more a community has to justify and the more protection people need where they are. A club can set almost any rule for its members, because leaving costs them an evening. A town whose dissenters would need £5,000 and a new job owes them better reasons. A country whose people have nowhere else to go owes them the most.
+
+National law can make leaving easier by guaranteeing residence in other parts of the country, recognising school records and qualifications everywhere and protecting property left behind. Children need protection that does not depend on leaving: an education that would let them live elsewhere and an adult outside the community they can turn to. None of this lets a community say "leave" instead of giving a reason.
 
 ## Would the arrangement survive a change of majority?
 

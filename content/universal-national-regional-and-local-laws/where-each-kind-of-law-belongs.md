@@ -18,7 +18,7 @@ The universal level adds only minimum standards that any response must meet: a f
 
 | Level     | What belongs there                                                                              | Examples                                                                                                                                   |
 | --------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| Universal | Prohibitions on the gravest wrongs, and minimum standards for any response                      | Prohibitions on murder, assault, enslavement, theft and fraud; a fair hearing; proportionate punishment                                    |
+| Universal | Prohibitions on the gravest wrongs, minimum standards for any response and the freedoms that keep both working | Prohibitions on murder, assault, enslavement, theft and fraud; a fair hearing; proportionate punishment; freedom to criticise and to leave |
 | National  | Rules that need one answer across the country, and protection of universal rights throughout it | Defence, foreign relations, the currency, rules for a common market, national conventions, national citizenship, a final court of appeal   |
 | Regional  | Most public services, and the response to wrongs                                                | Policing, criminal procedure and sentencing, health, education, welfare, much family and property law, planning frameworks, land value tax |
 | Local     | Decisions whose effects stay within a community                                                 | Bylaws, individual planning decisions, licensing, local services, the language of local schools, membership of local communities           |
@@ -47,7 +47,7 @@ Decisions that cross boundaries, such as building on the floodplain of a river s
 
 ## Universal
 
-The universal level holds the prohibitions examined in [which laws could apply everywhere?](which-laws-could-apply-everywhere.md): against wrongful killing, violence, enslavement, theft and fraud. It also holds the minimum standards that any response must meet, because a sound prohibition enforced unfairly still wrongs the people it binds. Definitions at the margins, such as the degrees of murder or the age of consent, can vary within the principle.
+The universal level holds the prohibitions examined in [which laws could apply everywhere?](which-laws-could-apply-everywhere.md): against wrongful killing, violence, enslavement, theft and fraud. It also holds the minimum standards that any response must meet, because a sound prohibition enforced unfairly still wrongs the people it binds, and the [freedoms to criticise, organise peacefully and leave](which-laws-could-apply-everywhere.md#protections-that-keep-the-others-working). Definitions at the margins, such as the degrees of murder or the age of consent, can vary within the principle.
 
 ## National
 

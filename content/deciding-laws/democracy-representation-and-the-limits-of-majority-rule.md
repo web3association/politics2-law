@@ -42,6 +42,23 @@ If a majority cannot make murder just, then votes are not the final test of law.
 
 Suppose two laws protect everyone equally well, at the same cost, and one restricts fewer freedoms without shifting the burden to anyone else. A vote for the greater restriction supplies no reason for it. If one law protects privacy better and the other makes fraud easier to prove, the choice depends on how much of one protection people are willing to give up for the other.
 
+## Who decides which law is most logical?
+
+People can dispute that too. If anyone who felt certain could impose their answer, the standard would hand power to the most confident faction. What makes a law right and who has authority to act when people disagree about it are separate questions.
+
+| Situation | Who decides |
+| --- | --- |
+| The law breaches a universal protection | An independent court can set it aside, whatever the vote |
+| One option is at least as good for everyone and better for some | The legislature, which should adopt it or explain publicly why it has not |
+| The options trade one protection, cost or preference against another | The people affected or their representatives, by a vote |
+| People disagree about which of these situations they are in | A court on the first, with published reasons, and the legislature on the rest |
+
+Having the better argument gives someone a case to put. It gives them no power to overrule others. A well-reasoned law that loses a vote can be proposed again, with the reasons for its rejection on record.
+
+This accepts a cost. A legislature will sometimes choose the worse law. The alternative is to let someone overrule it for being wrong, and then the same question returns: who corrects that person? A mistaken majority can change its mind at the next vote. A mistaken guardian may answer to nobody. That is why the power to overrule is confined to breaches serious enough to prevent people from living safely or correcting the mistake themselves.
+
+The same limit applies to an expert panel or a [superintelligence that finds a flaw](../superintelligence-and-law/engine-of-decidability.md) nobody else noticed. It should be heard and answered. Enacting the correction remains a decision for people who can be held to account.
+
 ## Rights, entrenchment and independent review
 
 Three safeguards protect universal protections from majorities:

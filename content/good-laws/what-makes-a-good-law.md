@@ -6,7 +6,7 @@ description: >-
 
 # What makes a good law?
 
-A good law can be explained, tested and defended to the people it binds. The method below turns the first principles into steps that anyone can apply, whether they support a proposal or oppose it.
+A good law can be explained, tested and defended to the people it binds. The method below turns the first principles into steps that anyone can apply, whether they support a proposal or oppose it. [Comparing ways to judge a law](comparing-ways-to-judge-a-law.md) weighs this standard against its strongest rivals.
 
 ## State the rule and its purpose
 
