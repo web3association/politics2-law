@@ -1,12 +1,12 @@
 ---
-description: "Why laws written for imperfect enforcement need rethinking when superintelligence can detect and act on almost every breach."
+description: "Why laws written for imperfect enforcement need rethinking when superintelligence can detect, act on or prevent almost every breach."
 ---
 
 # What if every breach could be detected?
 
 Read every proposed law as if every breach would lead to action. An occasional warning and a certain penalty can produce very different restrictions under exactly the same text.
 
-## Keep the text fixed
+## What changes when enforcement rises?
 
 Imagine 10,000 minor breaches in a year. Acting on one in a hundred produces 100 cases. Acting on every breach produces 10,000. At an unchanged appeal rate of 5%, the forum goes from five appeals to 500. Even if drafting the notice costs almost nothing, a ten-minute hearing for each appeal now needs more than eighty hours.
 

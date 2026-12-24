@@ -1,12 +1,12 @@
 ---
-description: "How intelligence could prepare and model competing drafts in hours, while people keep enough time to understand, object and consent."
+description: "How superintelligence could prepare and test competing drafts in hours, how much law people can follow and why they still need time to object and consent."
 ---
 
 # Drafting and agreeing laws faster
 
 Generate alternatives early and slow the process when a change affects who may be restrained or heard. Drafting can take minutes while people need days to discover what a new sentence would do to them.
 
-## Five options for parliament
+## Compare several responses before drafting one
 
 Start with the record of blocked access. Could existing law address it? Compare leaving the law unchanged, repealing an overlapping power, letting local officials manage routes, amending an existing obstruction rule and adopting the proposed 500 metre restriction.
 

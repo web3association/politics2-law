@@ -1,12 +1,12 @@
 ---
-description: "How to assign duties, stop harm and compensate people when an automated system or a person's agent acts on faulty evidence or exceeds its permission."
+description: "How to assign duties, stop harm and compensate people when an automated system or a person's agent acts on faulty evidence, exceeds its permission or causes harm nobody intended."
 ---
 
 # Who answers for an automated wrong?
 
 Give the injured person one place to seek a remedy. The organisation that commissioned the action should receive the complaint and arrange urgent help while responsibility is investigated. These are proposed duties. Actual rights depend on the applicable law and agreement.
 
-## Five readings of an £80 payment
+## What kind of failure was it?
 
 Alice authorises one purchase up to £100 from a named shop, withdraws permission at 09.00 and sees £80 on her statement at 09.05. Ask the operator for the time of commitment, acknowledgement of withdrawal and last opportunity to stop settlement.
 
@@ -53,6 +53,6 @@ EU law is moving part of the way. A [new directive](https://eur-lex.europa.eu/el
 
 Strict liability has limits. It suits harm to outsiders who [gained nothing from the risk](../good-laws/first-principles-harm-consent-and-reciprocity.md#does-creating-a-risk-count-as-harm). A customer who accepted a known risk in return for a lower price has a weaker claim. Punishment is a separate matter and still needs proof that a person knew what they were doing or took a reckless chance.
 
-## May the agent buy again?
+## When may an agent resume acting?
 
 Suppose the service repays Alice but still cannot establish when a withdrawal reaches the shop. Require fresh, direct approval of each order through a route both sides can check. The agent can compare offers and prepare the order. A refund after each dispute would still leave Alice financing mistakes and the shop uncertain whether it will be paid. Resume automatic purchasing only when the service can demonstrate that suppliers honour the agreed limits and withdrawals.

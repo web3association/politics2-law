@@ -20,14 +20,6 @@ Lawyers describe ownership as a bundle of separate rights. The legal philosopher
 
 These rights can be separated. A landlord keeps ownership while a tenant has possession. A mortgage lender holds a claim on a house without living in it. A conservation covenant removes the right to develop land while the rest of the bundle stays with the owner. Because the rights can be separated, a law can limit one of them without taking ownership as a whole.
 
-## Who owns a cryptocurrency balance after a disputed transfer?
-
-In England, Wales and Northern Ireland, [section 1 of the Property (Digital Assets etc) Act 2025](https://www.legislation.gov.uk/ukpga/2025/29/section/1) leaves room for personal property rights in digital things outside the two traditional categories of things in possession and things in action. It leaves open who owns a particular asset.
-
-Suppose Alice asks a company holding her cryptocurrency to pay a supplier once. A cryptocurrency network records two transfers. If [P = NP undermined the usual evidence of permission](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md), a replacement network might recognise the latest balance, restore an earlier one or hold the disputed amount aside. Each choice affects who can spend. A court would still need to establish what Alice authorised, what the supplier received in good faith and what each party can claim under the applicable rules.
-
-For a replacement system, preserve evidence of both transfers, give each party notice and let them contest the disputed amount without losing access to the rest where the balances can be separated. If no trusted digital replacement emerges, a claim against the company holding the funds might still have value. A person who held the asset directly may have nobody who promised to redeem it. If a new public register promised to honour those balances in national currency, the public would take on a new obligation. Decide openly where the money would come from and why that loss should be shared.
-
 ## Rights that already expire
 
 Many forms of property are limited in time by design.
@@ -42,6 +34,8 @@ Many forms of property are limited in time by design.
 | Freehold land                                | No limit, although it remains subject to tax, planning control and compulsory purchase           |
 
 The reasons are old ones. Patents and copyright reward creation for long enough to encourage it, then let the work pass to everyone. The rule against perpetuities, developed by English courts from the seventeenth century, stops people controlling property from the grave indefinitely. Contributionism's proposal that rights earned by contribution should expire follows the same logic. The analogy leaves open which rights should expire and when. A contributor's right to vote could end on leaving while a right to payment for work already done continues.
+
+Digital assets raise the same questions about what a right contains and who can prove they hold it. A cryptocurrency balance [after a disputed transfer](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md#who-owns-a-cryptocurrency-balance-after-a-disputed-transfer) is a hard case, because the record that shows ownership may itself be in doubt.
 
 ## Limits on use
 

@@ -1,16 +1,18 @@
 ---
-description: "When a court should reconsider a finding based on digital evidence and how to protect people who relied on the original decision."
+description: "When a court should reconsider findings that relied on digital evidence, what P = NP could change and how to protect people who relied on the original decision."
 ---
 
-# Would P = NP reopen earlier decisions?
+# Reopening earlier decisions when shared evidence fails
 
 Imagine a court orders a seller to pay £60,000 towards the buyer's repairs. Years later, the service that vouched for a crucial digital report can no longer establish who issued it. Should the seller get another hearing? The answer turns on what the report helped prove and whether the remaining evidence supports the finding.
+
+## Would P = NP reopen earlier decisions?
 
 [P versus NP](https://www.claymath.org/millennium/p-vs-np/) asks whether questions with short, efficiently checkable evidence for a yes answer can also be decided efficiently. The question remains open. P = NP would establish that such decisions can be made in polynomial time, the mathematical standard of efficiency here. As [Stephen Cook explains](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91), the practical consequences depend on how fast the methods turn out to be.
 
 If a breakthrough undermined the cryptography used to establish the origin of records, a court would need to ask which evidence it could still rely on. The date of a proof would tell it little about when any particular file was created or altered.
 
-## Which finding depended on the report?
+## Which findings depended on the evidence?
 
 Take the [Brennan house sale](../introduction/a-simple-worked-example.md). Assume that the buyer has already spent the award repairing the house. Consider three possible reasons for the original decision.
 
@@ -44,7 +46,15 @@ Reopening every payment would impose years of uncertainty on people who acted in
 
 If reliable digital evidence remains scarce for years, fund hearings where independent witnesses can testify and preserve separately held records for decisions that can cost someone their home or liberty. Make room for oral evidence and people without copies. Close repeated applications that add nothing, with reasons and an exception for material new evidence.
 
-## What happens to the £60,000?
+## Who owns a cryptocurrency balance after a disputed transfer?
+
+In England, Wales and Northern Ireland, [section 1 of the Property (Digital Assets etc) Act 2025](https://www.legislation.gov.uk/ukpga/2025/29/section/1) leaves room for personal property rights in digital things outside the two traditional categories of things in possession and things in action. It leaves open who owns a particular asset.
+
+Suppose Alice asks a company holding her cryptocurrency to pay a supplier once. A cryptocurrency network records two transfers. If P = NP undermined the usual evidence of permission, a replacement network might recognise the latest balance, restore an earlier one or hold the disputed amount aside. Each choice affects who can spend. A court would still need to establish what Alice authorised, what the supplier received in good faith and what each party can claim under the applicable rules.
+
+For a replacement system, preserve evidence of both transfers, give each party notice and let them contest the disputed amount without losing access to the rest where the balances can be separated. If no trusted digital replacement emerges, a claim against the company holding the funds might still have value. A person who held the asset directly may have nobody who promised to redeem it. If a new public register promised to honour those balances in national currency, the public would take on a new obligation. Decide openly where the money would come from and why that loss should be shared.
+
+## Who bears the loss when an award is reversed?
 
 Suppose a fresh hearing removes the seller's liability. Recovering £60,000 from the buyer would restore the seller's money but could force a sale of the repaired home. Leaving the award untouched would make the seller pay despite the failed finding. If a public body required the parties to rely on the faulty service and a redress scheme covers the error, it could repay the seller promptly and hear a separate claim about how much, if anything, to recover from the buyer. An unrecovered payment then falls on the scheme's funders.
 

@@ -36,6 +36,12 @@ A sound principle can still produce a bad law. Ask what evidence shows that the 
 
 Even the narrowest effective restriction can cost more than it is worth. Keeping a road clear might save drivers five minutes at the cost of preventing a demonstration from being heard before a vote.
 
+## Imagine the rule fully enforced
+
+A rule can look harmless because officials overlook most breaches. Ask what would happen if every breach led to action, because superintelligence could make that possible.
+
+Suppose a rule fines anyone who stands in a marked space for more than sixty seconds. The criteria are precise and the timing could be reliable. It would still punish someone waiting for help to board a bus. If the official who issues the fine will not hear why that person could not move, the procedure fails too. Test the wording, the procedure and [the result of enforcement](../superintelligence-and-law/comprehensive-enforcement.md) separately.
+
 ## How laws fail the tests
 
 * **Vagueness** hands discretion to officials, which invites selective enforcement.
@@ -57,7 +63,3 @@ Suppose the council releases the evidence at the end of day 26 and the owner nee
 ## Say what would justify revision
 
 Every law should say what evidence would show it is not working, and when that evidence will be reviewed. A law that cannot be shown to fail cannot be corrected. Setting the test in advance also guards against the opposite risk, that a law is repealed because it is unpopular rather than because it has failed. See [reasoned law-making in practice](../deciding-laws/reasoned-law-making-in-practice.md).
-
-## Four checks on a clear rule
-
-A rule imposing a fine after sixty seconds in a marked space can have precise criteria and reliable timing. If an official refuses to hear why a person was unable to move, the procedure can still fail. Punishing someone waiting for accessible assistance can also defeat the purpose. Test [application](../superintelligence-and-law/engine-of-decidability.md), procedure and [the result of enforcement](../superintelligence-and-law/comprehensive-enforcement.md) separately.

@@ -10,7 +10,7 @@ A tribunal has 1,200 claims for unpaid wages waiting and hears ten a week. The l
 
 ## What is a faster decision worth?
 
-Suppose the system makes a first decision and anyone who disagrees can have a hearing. If one party in ten asks for one, 120 cases go to the tribunal and the last is heard after 12 weeks. A worker who is owed £800 and cannot pay the rent gains more from an answer this week than from a better-argued answer in two years.
+Suppose the system makes a first decision and anyone who disagrees can have a hearing. If one claim in ten goes to a hearing, the tribunal has 120 to hear and the last takes place after 12 weeks. A worker who is owed £800 and cannot pay the rent gains more from an answer this week than from a better-argued answer in two years.
 
 The gain depends on people being able to ask. If few request a hearing because the notice is hard to understand, or because they fear their employer, a short queue shows that the process has failed to reach them.
 

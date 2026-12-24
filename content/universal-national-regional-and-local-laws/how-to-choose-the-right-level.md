@@ -38,7 +38,7 @@ Conventions also include units of measurement, filing deadlines, document format
 
 A level should take on only what it can fund and enforce. A rule that a wealthy region can enforce may be impossible for a poorer one, and a small community may lack the courts or inspectors a rule needs. Where a lower level cannot carry out a decision well, it can share the work with its neighbours or ask a higher level to carry it out, while keeping the choice itself.
 
-## Can a village hear a case against itself?
+## Who reviews a small community's decisions?
 
 A village can now afford to administer its own grants. Its only reviewer helped write the decision to refuse a resident funding. A second automated assessment could check the arithmetic and still rely on the same disputed account of what the resident asked for.
 
@@ -96,7 +96,7 @@ People can accept the three tests and still disagree about what they show. If th
 * **Neither level changes the division alone.** A change needs the consent of the national legislature and of most regions.
 * **People can ask for the map to be redrawn.** A community that is always outvoted may belong in a different unit or need one of its own.
 
-The European Union shows why the second rule matters. National parliaments holding a third of the votes allotted to them can make the European Commission reconsider a proposal that they think belongs at a lower level. They have done so [three times](https://www.europarl.europa.eu/factsheets/en/sheet/7/the-principle-of-subsidiarity). The Commission withdrew one proposal and kept the other two. At that stage, the body whose power is questioned gives the answer.
+The European Union shows why the second rule matters. In most areas, national parliaments holding a third of the votes allotted to them can make the European Commission reconsider a proposal that they think belongs at a lower level. They have done so [three times](https://www.europarl.europa.eu/factsheets/en/sheet/7/the-principle-of-subsidiarity). The Commission withdrew one proposal and kept the other two. At that stage, the body whose power is questioned gives the answer.
 
 ## Who counts as the community?
 

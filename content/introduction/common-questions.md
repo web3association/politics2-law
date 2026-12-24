@@ -18,6 +18,14 @@ Not entirely, but it can narrow one. Logic can show that a law does not follow f
 
 Many decisions are choices between options that are all permissible, and the people who bear the consequences should make them. Voting is the right tool for those choices. It is the wrong tool for deciding whether someone may be killed or robbed. See [democracy, representation and the limits of majority rule](../deciding-laws/democracy-representation-and-the-limits-of-majority-rule.md).
 
+## If the most logical law should win, who decides which law that is?
+
+Nobody gains the power to impose a law by being right about it. A court can set aside a law that breaches a universal protection. In other cases the legislature should adopt the better-reasoned law or explain publicly why it has not, and people vote where the choice depends on what they value. See [who decides which law is most logical?](../deciding-laws/democracy-representation-and-the-limits-of-majority-rule.md#who-decides-which-law-is-most-logical)
+
+## What if I am in the minority in my own community?
+
+You keep every universal protection, and you may argue for change or leave with your property. The community still owes you a reason for a rule that burdens you, and a stronger one if leaving would be hard. See [what a community owes its own minority](a-simple-worked-example.md#what-does-brennan-owe-its-own-minority) and [when leaving is a real choice](../deciding-laws/protecting-different-ways-of-life.md#when-is-leaving-a-real-choice).
+
 ## Isn't a universal core just one group's preferences?
 
 It would be if it were chosen by counting preferences. The claim is narrower: some protections, such as those against murder and fraud, can be justified to anyone, whatever their culture, because everyone needs them from everyone else. That claim should be tested. A few universal principles can have a very wide application. The right to a fair hearing, for example, can apply to disputes in every area of law. See [which laws could apply everywhere?](../universal-national-regional-and-local-laws/which-laws-could-apply-everywhere.md) and [where each kind of law belongs](../universal-national-regional-and-local-laws/where-each-kind-of-law-belongs.md).
@@ -45,6 +53,10 @@ An organisation associated with Curt Doolittle that is developing what it calls 
 ## What can superintelligence settle when people disagree about a law?
 
 An [engine of decidability](../superintelligence-and-law/engine-of-decidability.md) can show which conclusion follows from agreed premises. A dispute over [testimony](../superintelligence-and-law/challenging-evidence.md), authority or the fairness of a rule needs a hearing or a public choice.
+
+## Should superintelligence replace judges?
+
+It could prepare every case, and it could make a first decision in a money claim that can be reversed, unless either side asks for a person. Decisions about liberty, a home or a child should stay with a judge. Fewer mistakes are a strong reason to use it, but a court also exercises power that somebody has to answer for. See [should superintelligence decide cases?](../superintelligence-and-law/deciding-cases.md)
 
 ## If P = NP, could a court still rely on digital records?
 

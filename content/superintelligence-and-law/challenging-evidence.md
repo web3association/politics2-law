@@ -1,12 +1,12 @@
 ---
-description: "How affordable legal help, generated evidence and unequal access to the best models could change the prospects of a fair hearing."
+description: "How cheaper legal help, generated evidence and unequal access to the best systems could change the prospects of a fair hearing."
 ---
 
 # Evidence, testimony and access to justice
 
 In a dispute, someone must be able to say what they know, how they know it and what could prove them wrong. A persuasive summary can help locate that evidence and still be wrong about the decisive fact.
 
-## Who knew about the subsidence?
+## Who can vouch for each fact?
 
 In [the Brennan sale](../introduction/a-simple-worked-example.md), the Ashford buyer discovers subsidence six months after purchase. Repairs cost £60,000. The example tells us the seller knew and concealed it. A tribunal hearing the dispute would have to establish that knowledge.
 
@@ -14,7 +14,7 @@ An invoice might establish when cracks were filled. A contractor can testify to 
 
 Suppose a summary cites a survey that the supposed author never issued. Obtain the original and its history, allow both parties to challenge it and withdraw any finding that depended on it pending review. Missing confirmation alone cannot decide whether the seller lied.
 
-## What if everyone has the same copy?
+## When do matching records count as independent evidence?
 
 The buyer, seller and surveyor's archive might each produce the same file. If all three obtained it from the same service, agreement gives little independent evidence about who issued it. Look for a contemporaneous site diary, the contractor's account and evidence of what the seller received before completion. Let both sides test the dates and the witnesses' interests.
 

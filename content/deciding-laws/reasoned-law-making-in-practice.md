@@ -29,9 +29,11 @@ An independent body, such as a parliamentary committee or a council of legal exp
 * **Clarity.** Serious disruption is undefined, which gives officials wide discretion.
 * **Narrower alternative.** Keeping the access route clear meets the stated purpose with far less restriction, provided everyone can use it. If protesters repeatedly block the approach further along the street, an order confined to the entrance may be too narrow.
 
+Run the same cases through [both drafts](../superintelligence-and-law/drafting-and-agreeing-laws.md). A large crowd within 500 metres can leave access clear, and a small group can close the only accessible entrance. Record which facts would change the result under each.
+
 Review before enactment already exists in several countries. Finland's parliament has a Constitutional Law Committee that examines bills for their constitutionality before they pass, and France's Constitutional Council can review laws before they are promulgated.
 
-## What can the same staff achieve?
+## Would more staff solve the problem without a new law?
 
 Suppose 24 extra staff-hours are available. Staffing two entrances for eight hours takes 16. Briefing, relief and keeping records take another four. A team of two responding to obstructions for four hours would bring the total to 28. The wider power cannot supply the missing four hours.
 
@@ -45,7 +47,7 @@ Whatever the legislature decides, it publishes its reasons, including why it rej
 
 ## Review the effects
 
-Suppose the legislature adopts the broader law with a review clause. After two years, an independent reviewer reports on how often conditions were imposed, on which demonstrations, and whether access was kept clear. The review asks the question set when the law was made: did it achieve its purpose, and at what cost?
+Suppose the legislature adopts the broader law with a review clause. After two years, an independent reviewer reports on how often conditions were imposed, on which demonstrations, whether access was kept clear and whether fewer people took part in lawful demonstrations. The review asks the question set when the law was made: did it achieve its purpose, and at what cost?
 
 ## Amend, repeal or let the law expire
 
@@ -75,7 +77,3 @@ The same discipline applies when a region tries a new approach within national g
 * **How the results reach the national guidance.** The guidance is reviewed on a fixed cycle that takes regional results into account, so that a trial which shows the guidance to be wrong can change it.
 
 A rule that works in one region can then be proposed for others, with the trial's results as its evidence. One that fails can be ended without the whole country having borne its cost.
-
-## Testing the two drafts
-
-Run the same cases through [both draft rules](../superintelligence-and-law/drafting-and-agreeing-laws.md). A crowd within 500 metres can leave access clear. A small obstruction can close the only accessible entrance. Record which facts would change the decision and review both access and lawful participation after two years.

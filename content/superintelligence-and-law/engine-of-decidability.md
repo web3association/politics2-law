@@ -1,5 +1,5 @@
 ---
-description: "How intelligence models could trace a law or claim through definitions, evidence, rules and exceptions, and show where judgement remains."
+description: "How superintelligence could trace a law or claim through definitions, evidence, rules and exceptions, and show where judgement remains."
 ---
 
 # What could an engine of decidability settle?

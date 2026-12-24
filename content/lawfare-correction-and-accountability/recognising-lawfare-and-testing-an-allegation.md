@@ -26,7 +26,7 @@ Keeping the claims separate makes an allegation more credible. A sound law appli
 
 ## When proceedings themselves impose the burden
 
-Investigation, arrest, bail conditions, legal fees and years of uncertainty are punishments in themselves, whatever the verdict. Strategic lawsuits against public participation, often called SLAPPs, use the cost of litigation to silence journalists and campaigners. Some jurisdictions now let courts dismiss such claims early. Many US states have anti-SLAPP laws, and the European Union adopted a directive against them in 2024.
+Investigation, arrest, bail conditions, legal fees and years of uncertainty are punishments in themselves, whatever the verdict. Volume alone proves little, because [many claims can arise from one real error](../superintelligence-and-law/cheap-claims-and-lawfare.md). Repeated proceedings that impose costs on a single critic are stronger evidence. Strategic lawsuits against public participation, often called SLAPPs, use the cost of litigation to silence journalists and campaigners. Some jurisdictions now let courts dismiss such claims early. Many US states have anti-SLAPP laws, and the European Union adopted a directive against them in 2024.
 
 ## Liberal-leaning laws presented as universal
 
@@ -56,7 +56,7 @@ Speech, protest and association deserve particular attention, because they are h
 
 ## Comparing like cases across political viewpoints
 
-Selective enforcement is best shown by comparison. Gather cases in which people with different views did similar things, such as holding a demonstration, publishing a comment or organising a group, and compare how the authorities responded: whether they investigated, arrested, charged and convicted, and how long each stage took. Consistent differences that track viewpoint and cannot be explained by differences in conduct are evidence of selective enforcement.
+Selective enforcement is best shown by comparison. Gather cases in which people with different views did similar things, such as holding a demonstration, publishing a comment or organising a group, and compare how the authorities responded: whether they investigated, arrested, charged and convicted, and how long each stage took. Include cases that were delayed or in which the target gave up defending. Consistent differences that track viewpoint and cannot be explained by differences in conduct are evidence of selective enforcement.
 
 Suppose observers record 20 obstructions of [the entrance to parliament](../deciding-laws/reasoned-law-making-in-practice.md) by each of two campaigns. Eight incidents lead to charges against the first campaign's supporters and two against the second's. But in the first campaign 16 obstructions continued after a request to move, compared with four in the second. If all the charges arose from continuing obstructions, each campaign faced charges in half of those cases.
 
@@ -65,5 +65,3 @@ Now suppose the police let one side finish speaking and ordered the other to mov
 ## What evidence would change the assessment?
 
 An allegation should say in advance what would count against it. If comparable cases turn out to have been treated alike, the claim of selective enforcement fails. If no narrower rule would protect the universal interest, the claim that the law is unjust is weaker. Allegations that cannot be disproved are not evidence, and they weaken the case against real lawfare.
-
-Compare [mass claims arising from one error](../superintelligence-and-law/cheap-claims-and-lawfare.md) with repeated proceedings imposing costs on one critic. Include delay and abandoned defences when testing whether comparable conduct received different treatment.

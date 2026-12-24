@@ -6,7 +6,7 @@ description: "How a benefits office can get the arithmetic right and still have 
 
 A benefits office proposes to deduct £200 from Jo's next payment. Its system has identified the right person, the right employer and the right total earnings. Jo disputes the debt. What would the office have to show?
 
-## Two pay histories with the same total
+## Why a correct total is not enough
 
 Suppose a benefit of £100 is payable for each week in which a person earns less than £200. Jo received £100 in each of the first two weeks of May and nothing in the next two. The employer reported earnings of £800 for the four weeks together.
 
@@ -19,7 +19,7 @@ The system divides £800 by four. At exactly £200 a week, Jo would have been en
 
 A rule based on average earnings would settle the question. It would also cost Jo £200 even if the second history were proved. Changing the period over which earnings count is a change in the law. Whoever proposes it must justify it to the people who stand to lose.
 
-## What can the office establish?
+## What can the records establish?
 
 Jo's case is fictional. In Australia, the [Commonwealth Ombudsman](https://www.ombudsman.gov.au/__data/assets/pdf_file/0029/286463/Centrelinks-automated-debt-raising-and-recovery-system-investigation-report.pdf#page=45) explained in 2017 why an annual income figure could give the wrong answer to a fortnightly benefits question. A person doing the same calculation could make the same mistake.
 

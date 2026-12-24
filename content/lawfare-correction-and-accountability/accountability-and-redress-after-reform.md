@@ -24,6 +24,8 @@ The UK's response to the Post Office Horizon scandal, which quashed convictions 
 
 An authority that waits for complaints will miss some of those it harmed. It should search its own records, notify those affected and offer a way to establish losses where records are missing. Repaying money wrongly taken need not wait for a finding of misconduct.
 
+Where [one fault affected many decisions](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md#when-should-one-decision-cover-many-cases), an independent reviewer can settle the shared question once, after giving everyone affected notice and a chance to reply. What each person is owed may still need its own decision. A statute can remove a conviction in one step. Recovering lost income, housing or a reputation can take longer and needs money set aside for it. The same duties apply when [an automated system caused the harm](../superintelligence-and-law/remedies-for-automated-wrongs.md).
+
 ## Notice: officials who were shown the defect
 
 Accountability for the officials involved depends partly on what they knew. An official who applied a law in good faith, with no reason to doubt it, is in a different position from one who was shown, with evidence and reasoning, that the law was unsound or was being applied selectively, and who carried on regardless.
@@ -75,7 +77,3 @@ Every form of accountability needs a fair process. Findings of misconduct should
 ## Repairing institutions as well as individual cases
 
 Redress for individuals should come with changes that stop the harm recurring: new guidance for police and prosecutors, independent review of similar cases, changes to how officials are appointed, and published reports on what went wrong. The test of a reform is whether the same injustice could happen again under the next government, whichever side it represents.
-
-Under the [proposed redress process](../superintelligence-and-law/remedies-for-automated-wrongs.md), the commissioning body gives reasons, arranges immediate relief and pays redress where responsible. Record holders correct the underlying evidence. An independent reviewer should look for [other decisions that depended on the same fault](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md) without waiting for individual complaints. Give affected parties notice and a chance to reply before changing a finding.
-
-For [a fault affecting many earlier decisions](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md#when-should-one-decision-cover-many-cases), distinguish a shared finding about the evidence from the remedy owed to each party. A statutory correction can remove a conviction in one step. Recovering lost income, housing or a reputation may still require an individual decision and money to carry it out.

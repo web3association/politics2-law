@@ -1,12 +1,12 @@
 ---
-description: "How models could examine who benefits, who bears costs and who consented, from the position of everyone affected."
+description: "How to examine who benefits, who bears the costs and who consented, from the position of everyone affected."
 ---
 
 # Testing reciprocity from every side
 
 A law passes a stronger test when its supporters can defend the burdens it imposes after exchanging places with those affected. A prediction that most people would agree tells us little about the person bearing the largest cost.
 
-## Change who holds office
+## Reverse the roles of everyone affected
 
 Officials want members, staff and visitors to reach parliament. Demonstrators want those same people to see and hear an objection while a vote can still change. Give today's officials the role of tomorrow's dissenters. Would they authorise their successors to treat an embarrassing crowd as a serious disruption even when everyone can enter?
 

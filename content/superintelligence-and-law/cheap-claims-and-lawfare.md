@@ -6,7 +6,7 @@ description: "How cheap complaints and filings could uncover genuine wrongs, ove
 
 A flood of complaints may expose a common wrong. It can also make the cost of answering a claim the punishment. Volume alone cannot distinguish the two.
 
-## Give the same number of claims two histories
+## One common wrong or repeated pressure?
 
 Five hundred tenants receive an incorrect assessment from one office. Each can now prepare a claim at little cost. A common hearing on the calculation can correct all five hundred while preserving separate hearings for consequential losses.
 
