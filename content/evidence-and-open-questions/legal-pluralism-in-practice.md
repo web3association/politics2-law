@@ -34,5 +34,6 @@ In each system, a court at the top settles conflicts between levels: the US Supr
 * Coordination does not require uniformity. Uniform laws and mutual recognition can make trade and cross-border cases work without a single code.
 * A settlement is only as secure as the body that can change it. Federal guarantees are harder to withdraw than devolved powers.
 * Variation produces evidence. When neighbouring jurisdictions choose different rules, their results can be compared, as with differences in sentencing between US states.
+* Access to the text is only part of access to justice. A resident can compare translated rules cheaply and still need [an independent advocate](../superintelligence-and-law/challenging-evidence.md#equal-access-to-an-effective-reply) to challenge the record in court.
 
 Comparisons need care, because jurisdictions differ in many ways at once, and a difference in outcomes may reflect something other than the rule being compared. See [what the evidence can establish](what-the-evidence-can-establish.md).

@@ -1,7 +1,7 @@
 ---
 description: >-
-  Three tests for deciding which level should make a decision, and how the
-  nation and a region can share one, worked through with two examples.
+  Three tests for deciding which level should make a decision, how levels can
+  share one and who settles a dispute about which level decides.
 ---
 
 # How to choose the right level
@@ -38,11 +38,23 @@ Conventions also include units of measurement, filing deadlines, document format
 
 A level should take on only what it can fund and enforce. A rule that a wealthy region can enforce may be impossible for a poorer one, and a small community may lack the courts or inspectors a rule needs. Where a lower level cannot carry out a decision well, it can share the work with its neighbours or ask a higher level to carry it out, while keeping the choice itself.
 
+## Who reviews a small community's decisions?
+
+A village can now afford to administer its own grants. Its only reviewer helped write the decision to refuse a resident funding. A second automated assessment could check the arithmetic and still rely on the same disputed account of what the resident asked for.
+
+Let the village decide the programme within its powers. Arrange an outside hearing where it cannot provide an impartial one locally. Give the reviewer access to the relevant evidence, the authority to order a remedy and a way to make the village comply before the opportunity is lost. Keep a record of who may act if the usual reviewer has a conflict.
+
+Test the reverse case too. A regional service that hears few appeals may be slow or inaccessible in the resident's language. If a genuinely independent local reviewer can act faster, retain local hearings with a wider route for conflicts. Reconsider the division of work when the community can actually deliver the same protection.
+
 ## A river shared by several regions
 
 Three regions sit along one river. The upstream region wants to allow building on its floodplain. Doing so would speed the flow of water downstream and raise the risk of flooding in the two regions below.
 
-Building rules for most of the upstream region's land are a local choice. The floodplain is different on all three tests. Its consequences fall partly on the regions downstream. The knowledge needed to judge the risk, of flows and flood levels along the whole river, is held by no single region. And flood rules work only if they are consistent along the river's length. The decision therefore belongs to a body in which all three regions take part, or to a shared rule for the whole river basin. Each region keeps control of the decisions whose consequences stay within it.
+Building rules for most of the upstream region's land are a local choice. The floodplain is different on all three tests. Its consequences fall partly on the regions downstream. The knowledge needed to judge the risk, of flows and flood levels along the whole river, is held by no single region. The regions need to agree how much extra risk, if any, the towns downstream should bear.
+
+Suppose the new homes would bring the upstream region a net gain of £160,000 a year. In each of two downstream towns the annual chance of a flood causing £5 million of damage rises from 1% to 2%. The extra damage expected each year is 1% × £5 million × 2, or £100,000. Paying the towns that sum each year covers the loss on average. If storing water upstream for £70,000 a year restores the original risk, the three regions gain £90,000 a year between them instead of £60,000 and families are spared the extra risk of losing their homes.
+
+For one development the towns could agree to the work on condition that the developer pays for storage and upkeep. If dozens of developments each add a little risk, all three regions may need a shared limit for the whole river basin. Their claim to decide together extends to the flood risk. It gives the two downstream regions no right to dictate the appearance of houses upstream. Each region keeps control of the decisions whose consequences stay within it.
 
 ## Sharing a decision between levels
 
@@ -67,11 +79,30 @@ National guidance sets out the known health risks of cannabis, such as dependenc
 
 The national process does not decide whether the study goes ahead. It sets the steps any such study must follow. Participants must be adults who agree to take part after being told the risks. Their health must be monitored. The study must state in advance what it will measure and when it will stop, and its results must be published whatever they show. An independent body checks the region's plan against those steps and approves it. If the region then cuts corners, for example by admitting participants without explaining the risks or by ignoring signs of harm, it is liable for the harm that results. If the study is run properly and finds the risks smaller or larger than the guidance assumed, the guidance should be revised.
 
-Switzerland runs trials of this kind. A change to its Narcotics Act, in force from 2021 for ten years, allows scientific pilot trials of regulated cannabis sales that are limited in time, place and scope. Cities, cantons and research teams propose the trials, and the Federal Office of Public Health approves each one after consulting the canton and municipality involved. Participants must be adults who already use cannabis and live in the canton where the trial runs. By June 2025 about 10,400 adults were taking part in seven trials, whose results are meant to inform how cannabis is regulated across the country.
+Switzerland runs trials of this kind. A change to its Narcotics Act, in force from 2021 for ten years, allows scientific pilot trials of regulated cannabis sales that are limited in time, place and scope. Cities, cantons and research teams propose the trials, and the Federal Office of Public Health approves each one after consulting the canton and municipality involved. Participants must be adults who already use cannabis and live in the canton where the trial runs. By [June 2025](https://www.bag.admin.ch/dam/en/sd-web/l6svZGPjJ1bp/Analyse_Pilotversuche_Cannabis_Executive%20Summary_2025_EN.pdf) about 10,400 adults were taking part in seven trials, whose results are meant to inform how cannabis is regulated across the country.
+
+A trial among existing users can show whether they buy less on the black market. It cannot by itself tell us how many people would start using cannabis if access were widened.
 
 ## Subsidiarity
 
-Taken together, the tests produce a principle often called subsidiarity: decisions should be taken at the lowest level able to take them well, and higher levels should act only where lower ones cannot. In practice most decisions sit with regions and localities, and the national level holds what needs one answer across the country, or sets the process within which regions choose. [Where each kind of law belongs](where-each-kind-of-law-belongs.md) maps the main areas of law to each level and gives a rough split of statute law between them.
+Taken together, the tests produce a principle often called subsidiarity: decisions should be taken at the lowest level able to take them well, and higher levels should act only where lower ones cannot. In practice most decisions sit with regions and localities, and the national level holds what needs one answer across the country, or sets the process within which regions choose. [Where each kind of law belongs](where-each-kind-of-law-belongs.md) maps the main areas of law to each level and illustrates the division with nine titles of the US Code.
+
+## Who decides which level decides?
+
+People can accept the three tests and still disagree about what they show. If the nation settles every dispute about its own powers, it can take back any decision it likes. If each region settles its own, a region can call any harm to its neighbours a local matter. Four rules guard against both:
+
+* **The level that wants to take a decision away has to justify it.** It must show which consequences spill over and why the lower level cannot deal with them.
+* **Neither level judges its own case.** An independent court, with members chosen by both levels, decides disputes about powers and publishes its reasons.
+* **Neither level changes the division alone.** A change needs the consent of the national legislature and of most regions.
+* **People can ask for the map to be redrawn.** A community that is always outvoted may belong in a different unit or need one of its own.
+
+The European Union shows why the second rule matters. In most areas, national parliaments holding a third of the votes allotted to them can make the European Commission reconsider a proposal that they think belongs at a lower level. They have done so [three times](https://www.europarl.europa.eu/factsheets/en/sheet/7/the-principle-of-subsidiarity). The Commission withdrew one proposal and kept the other two. At that stage, the body whose power is questioned gives the answer.
+
+## Who counts as the community?
+
+A region of 200,000 people wants to flood a valley for a reservoir. The 2,000 people who live there oppose it by nine to one. A regional vote would approve the dam and a vote in the valley would stop it. Whoever draws the boundary has settled the question before anyone votes.
+
+Consequences fall on both groups, so neither vote is enough. The valley would lose its homes and the region might lack water. The region should have to show how much water it needs, compare leaks, wells and other sites, and offer the valley more than the price of its houses. A court should be able to test whether it did. If the water would mostly keep lawns green, the valley should keep its homes. If the region's taps would run dry and no other source exists, the region has the stronger claim and still owes the valley somewhere to live together.
 
 ## When local variation infringes a universal protection
 

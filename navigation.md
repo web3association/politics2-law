@@ -21,6 +21,7 @@
 
 * [First principles: harm, consent and reciprocity](content/good-laws/first-principles-harm-consent-and-reciprocity.md)
 * [What makes a good law?](content/good-laws/what-makes-a-good-law.md)
+* [Comparing ways to judge a law](content/good-laws/comparing-ways-to-judge-a-law.md)
 
 ## Deciding laws
 
@@ -28,6 +29,7 @@
 * [Protecting different ways of life](content/deciding-laws/protecting-different-ways-of-life.md)
 * [Citizenship, membership and equal treatment in law](content/deciding-laws/citizenship-membership-and-equal-treatment.md)
 * [Reasoned law-making in practice](content/deciding-laws/reasoned-law-making-in-practice.md)
+* [Making laws in an emergency](content/deciding-laws/laws-in-an-emergency.md)
 * [Changing the rules fairly: transition, expectations and compensation](content/deciding-laws/changing-the-rules-fairly.md)
 
 ## Universal, national, regional and local laws
@@ -52,6 +54,19 @@
 * [The Natural Law Institute and its work](content/the-natural-law-institute/the-natural-law-institute-and-its-work.md)
 * [Natural law and the United States](content/the-natural-law-institute/natural-law-and-the-united-states.md)
 * [Natural law beyond the United States](content/the-natural-law-institute/natural-law-beyond-the-united-states.md)
+
+## Superintelligence
+
+* [What could an engine of decidability settle?](content/superintelligence-and-law/engine-of-decidability.md)
+* [Testing reciprocity from every side](content/superintelligence-and-law/testing-reciprocity.md)
+* [Drafting and agreeing laws faster](content/superintelligence-and-law/drafting-and-agreeing-laws.md)
+* [What if every breach could be detected?](content/superintelligence-and-law/comprehensive-enforcement.md)
+* [Evidence, testimony and access to justice](content/superintelligence-and-law/challenging-evidence.md)
+* [When bringing a claim costs almost nothing](content/superintelligence-and-law/cheap-claims-and-lawfare.md)
+* [Challenging an automated decision](content/superintelligence-and-law/challenging-an-automated-decision.md)
+* [Should superintelligence decide cases?](content/superintelligence-and-law/deciding-cases.md)
+* [Reopening earlier decisions when shared evidence fails](content/superintelligence-and-law/p-versus-np-and-earlier-decisions.md)
+* [Who answers for an automated wrong?](content/superintelligence-and-law/remedies-for-automated-wrongs.md)
 
 ## Evidence and open questions
 

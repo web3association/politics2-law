@@ -52,10 +52,16 @@ Take the house-sale fraud from [the worked example](../introduction/a-simple-wor
 
 The answer, that the seller imposed a cost through false testimony and owes restitution, matches the conventional result. The method's distinctive claim is that the same procedure can decide far harder cases, including whether a law itself imposes costs on one group for the benefit of another.
 
+Now suppose neither party could have discovered the defect. One buyer might pay more for a guarantee. Another might prefer a lower price and bear the risk. Both bargains could be reciprocal. If the parties said nothing about the risk, what principle tells us which bargain the law should presume?
+
 ## Criticisms and open questions
 
-* **Completeness.** Critics doubt that every legal question can be made fully decidable, because applying any rule to new facts involves some judgement.
+* **Completeness.** Critics doubt that every legal question can be made fully decidable, because applying any rule to new facts [involves some judgement](../understanding-law/what-are-laws.md#what-happens-when-a-rule-runs-out).
 * **Availability.** Much of the work is unpublished, so outsiders cannot yet fully assess the method.
 * **Application.** It is not yet clear how its proposals would be adopted, or who would apply its tests in practice.
 
 None of these settles whether the method is sound. Together they show what evidence would help: published volumes, worked cases and independent assessment.
+
+## Applying the ideas to automated analysis
+
+The [engine of decidability](../superintelligence-and-law/engine-of-decidability.md) is a proposed application of these ideas. Its four possible answers, [role reversal](../superintelligence-and-law/testing-reciprocity.md) and [checks on generated testimony](../superintelligence-and-law/challenging-evidence.md) are ways to test the proposal. The Institute's account of decidability does not establish that any implementation is complete.
