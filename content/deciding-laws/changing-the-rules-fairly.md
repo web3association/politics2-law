@@ -24,6 +24,14 @@ No one has a right that the law will stay the same. Legislatures can change tax 
 * **Property already held.** Rights a person already holds, such as land, shares or an accrued pension, generally have stronger protection. Under the European Convention on Human Rights, taking property [normally requires compensation](https://ks.echr.coe.int/documents/d/echr-ks/guide_art_1_protocol_1_eng-pdf#page=42) reasonably related to its value. Changing the rules for the future, including by taxing what people own, is generally not a taking. See [what ownership means in law](../understanding-law/what-ownership-means-in-law.md).
 * **Status already granted.** Citizenship, permanent residence and licences already issued are protected against arbitrary withdrawal, and international law restricts the withdrawal of citizenship in particular. See [citizenship, membership and equal treatment in law](citizenship-membership-and-equal-treatment.md).
 
+## When has a status been granted?
+
+Italy's 2025 reform shows how much can turn on that question. Under the earlier law, a descendant of an Italian citizen was regarded as a citizen from birth but had to apply before using that status. The reform treated many descendants born abroad with another nationality as never having been citizens unless they had applied, or been given an appointment to apply, by 27 March 2025.
+
+In 2026 the [Italian Constitutional Court](https://www.cortecostituzionale.it/uploads/legal_summary/Legal-summary-63-of-2026-6ab269dd90cbb.pdf) upheld the change. It accepted that the rule was retroactive. It also found that people who had never sought recognition had a weaker expectation than recognised citizens or those who had already applied, and that a reform limited to future births would have left millions of unrecognised claims untouched.
+
+The applicants had filed their case on 28 March, one day after the deadline. Nobody could meet a deadline that had already passed when the rule was announced. A government may fear that notice would bring a rush of claims. Would a short period open only to people who could show they had already begun gathering documents meet that concern? A state that relies on surprise should explain why a narrower safeguard would fail.
+
 ## Tools for a fair transition
 
 When a reform changes rules that people relied on, several tools can spread the cost fairly. Each suits different cases.

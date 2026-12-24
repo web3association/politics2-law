@@ -8,7 +8,13 @@ An engine of decidability could settle a question whose rule and facts are clear
 
 The [Natural Law Institute](../the-natural-law-institute/the-natural-law-institute-and-its-work.md) asks how to make decisions depend on observable facts and agreed criteria. The engine described here is a proposal for applying that idea. A drafting service could compare many readings of a clause. A court still needs to establish which text governs and whether a disputed fact has been proved.
 
-The [2023 professional writing study](https://pubmed.ncbi.nlm.nih.gov/37440646/) offers evidence on drafting tasks. Legal correctness and the completeness of the rules need independent tests.
+## How reliable is legal analysis today?
+
+The evidence supports using these systems and checking them. In [a randomised trial](https://www.law.berkeley.edu/wp-content/uploads/archive/2025/12/AI-Powered-Lawyering.pdf), law students completed six legal tasks with one of two AI tools or with neither. Both tools improved the quality of the work and raised productivity on five of the six. One of them also introduced more invented material. The other, which drew on a legal database, produced about as much as students working unaided.
+
+A [test of leading legal research tools](https://arxiv.org/abs/2405.20362) found false or misleading answers in 17% to 33% of queries, although their sellers had advertised them as avoiding the problem. The systems in both studies date from 2024, so the figures describe those versions. Later systems need testing on the task for which they will be used.
+
+The errors reach real cases. In 2025 the High Court in England considered [a claim that cited cases which did not exist](https://www.judiciary.uk/wp-content/uploads/2025/06/Ayinde-v-London-Borough-of-Haringey-and-Al-Haroun-v-Qatar-National-Bank.pdf). An opponent or a judge can look up a citation. A plausible misreading of a real case is harder to notice, which is why an engine should show every step from the source to the answer.
 
 ## Four answers to one dispute
 

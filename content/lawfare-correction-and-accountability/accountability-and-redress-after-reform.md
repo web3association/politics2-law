@@ -36,7 +36,7 @@ Legislators and ministers who made or defended an unsound law answer first to th
 
 ## Professional duties and abuse of discretion
 
-Prosecutors, police, judges and civil servants have professional duties, such as the duty to act impartially and to disclose evidence. Where they used their discretion to target people for their views, or ignored evidence that a prosecution was unjust, they can face professional discipline, dismissal or disqualification from public office. England and Wales has long treated serious misconduct in public office as a crime in its own right.
+Prosecutors, police, judges and civil servants have professional duties, such as the duty to act impartially and to disclose evidence. Where they used their discretion to target people for their views, or ignored evidence that a prosecution was unjust, they can face professional discipline, dismissal or disqualification from public office. England and Wales has long treated serious misconduct in public office as a crime in its own right. A [bill before Parliament](https://bills.parliament.uk/bills/4019) in December 2026 would replace that common-law offence with offences defined in statute, and would require public authorities and officials to be candid with inquiries and investigations.
 
 ## Criminal liability and the law at the time
 

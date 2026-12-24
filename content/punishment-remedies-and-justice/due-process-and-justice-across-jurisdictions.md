@@ -18,6 +18,16 @@ The person who makes a claim must usually prove it. In criminal cases in common-
 
 Failures here can be devastating. In [Hamilton and others v Post Office](https://www.judiciary.uk/wp-content/uploads/2022/07/Hamilton-Others-v-Post-Office-summary-230421.pdf) in 2021, the Court of Appeal in England and Wales quashed 39 convictions that depended on the reliability of the Horizon computer system. The Post Office had failed to investigate and disclose problems that could explain apparent shortfalls. Three convictions stood because the cases did not depend on Horizon's reliability. In 2024 Parliament [quashed convictions meeting statutory conditions](../superintelligence-and-law/p-versus-np-and-earlier-decisions.md#when-should-one-decision-cover-many-cases).
 
+## Who has to show that a computer was wrong?
+
+Courts in England and Wales presumed that a computer was working correctly unless there was evidence to the contrary. A sub-postmaster could challenge that only with evidence of a fault, and the Post Office held the records that might reveal one. In February 2026 a justice minister [told the House of Lords](https://www.theyworkforyou.com/lords/?id=2026-02-11a.258.1) that the presumption can create "an enormous obstacle for defendants". The government was still considering how to change it.
+
+There is a case for a presumption. Without one, a prosecutor might have to prove that every breath-testing device, till and phone was working before a routine trial could begin. Reversing the burden in every case would add delay where nobody doubts the record.
+
+A narrower rule can separate the two situations. The party relying on a system discloses known faults, error reports and changes to the software from the start. If the other side then identifies a specific reason for doubt, the party that can inspect the system has to show that it was reliable for the purpose in question. In the Horizon cases, that would have placed the task on the organisation with the records. The rule still depends on honest disclosure, so concealing a known fault needs a penalty of its own.
+
+The same approach suits [evidence produced by superintelligence](../superintelligence-and-law/challenging-evidence.md). Identify the original material, any translation and the inference in dispute. Give each side time and independent help to question them. Where a deadline would make the challenge pointless, allow a pause or interim protection.
+
 ## Independent courts and a fair hearing
 
 A fair hearing requires a decision-maker who is independent of the parties and of the government, who hears both sides and who gives reasons. Hearings should usually be public, so that the community can see justice done and test it. Where a judge's appointment, pay or tenure depends on pleasing those in power, the hearing is not independent, however fair its procedures look.
@@ -55,5 +65,3 @@ The same questions apply to decisions taken by code on Web3 networks, such as a 
 ## Cross-border cases and enforcement
 
 Return to the house sale across the boundary between two communities in [the worked example](../introduction/a-simple-worked-example.md). Both recognise the wrong, but they may disagree about which court hears the case, which procedure applies and how a judgment from one is enforced in the other. Agreements on jurisdiction and on mutual recognition of judgments let a shared protection work across borders. Without them, a wrongdoer can escape a judgment by moving assets or people to another jurisdiction. Extradition plays the same role in criminal cases, and usually requires that the act be an offence in both jurisdictions.
-
-For [machine-generated evidence](../superintelligence-and-law/challenging-evidence.md), identify the original material, translation and contested inference. Give each side time and independent help to question it. Where a deadline would make the challenge pointless, allow a pause or interim protection.

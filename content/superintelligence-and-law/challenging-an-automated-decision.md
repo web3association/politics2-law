@@ -33,6 +33,20 @@ The office should have to establish the debt before it collects. Jo should be ab
 
 In Australia the [Royal Commission into the Robodebt Scheme](https://robodebt.royalcommission.gov.au/publications/report) recommended giving people a chance to challenge debts before referral for recovery and, unless expressly authorised, suspending recovery during a dispute.
 
+## What does the law already require?
+
+In the UK, [new rules](https://www.legislation.gov.uk/ukpga/2025/18/section/80) took effect in February 2026. Where a significant decision about someone rests solely on automated processing of personal data, the organisation must tell them about it, let them make representations, provide human intervention on request and let them contest the result. A decision falls outside that description if a person was meaningfully involved in taking it.
+
+The EU's [AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) classes systems that decide eligibility for public benefits as high-risk. Article 86 sets out a right to a clear explanation of the part such a system played in a decision and of the decision's main elements. The main duties for these systems have been [postponed until 2 December 2027](https://eur-lex.europa.eu/eli/reg/2026/1744/oj). Article 86 sits outside the postponed sections but relies on a classification within them, so when it first applies is open to argument.
+
+Would the UK safeguards have helped Jo? They would give Jo notice and a way to object. Three gaps remain.
+
+* **Nominal involvement.** An official who approves 120 deductions an hour has thirty seconds for each. Finding weekly payroll records might take ten minutes. Whether that counts as meaningful involvement could decide whether the safeguards apply at all.
+* **Independence.** The human intervention comes from the organisation that made the decision. Jo also needs a reviewer from outside it.
+* **Timing.** The four safeguards do not include a pause. The deduction can still be made on Wednesday.
+
+An authority can close those gaps without waiting for legislation. It can stop collection when a debt is disputed, publish how long officials spend on each case and send unresolved objections to an independent tribunal.
+
 ## What about people who never objected?
 
 If the office discovers that it has used the same assumption in other cases, it should review them all, including those already paid. It should refund unsupported deductions, correct the records and [remedy further losses](../lawfare-correction-and-accountability/accountability-and-redress-after-reform.md) where it can. The people least able to challenge the decision are the easiest to miss when [judging whether the reform worked](../evidence-and-open-questions/what-the-evidence-can-establish.md#who-never-appealed).
