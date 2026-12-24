@@ -1,7 +1,8 @@
 ---
 description: >-
   The house-sale fraud and a murder compared: what is owed to the victim, what
-  punishment is for, and how far sentences may vary.
+  punishment is for, how far sentences may vary and whether the limits allow the
+  death penalty.
 ---
 
 # One wrong, several possible responses
@@ -56,3 +57,17 @@ Regions can legitimately differ in how they respond to the same wrong, within li
 * The response must not be cruel or degrading.
 
 Within those limits, one region may favour restitution and supervision while another favours imprisonment. The differences reflect local judgements about the aims of punishment, and they can be compared over time to see which works better. See [legal pluralism in practice](../evidence-and-open-questions/legal-pluralism-in-practice.md).
+
+## Do the same limits allow the death penalty?
+
+Communities disagree about the death penalty more deeply than about most sentences. Three of the principles used here count against it.
+
+* **Mistakes have to be correctable.** A prisoner wrongly convicted can be released and compensated. A person who has been executed cannot.
+* **Force needs a present reason.** Restraint is justified [while the danger lasts](../good-laws/first-principles-harm-consent-and-reciprocity.md#why-may-a-law-bind-someone-who-never-agreed-to-it). A prisoner who is securely held no longer poses the danger that justified restraining them.
+* **A heavier penalty needs evidence.** In 2012 the [US National Research Council](https://nap.nationalacademies.org/catalog/13363/deterrence-and-the-death-penalty) concluded that existing studies do not show whether capital punishment lowers homicide rates, raises them or makes no difference.
+
+The strongest reply is retributive. Someone who deliberately takes a life has forfeited their own, on this view, and a lesser penalty treats the victim's life as worth less. The reversed-positions test does not defeat that argument, because its supporters may sincerely accept the same penalty for themselves. The [International Covenant on Civil and Political Rights](https://treaties.un.org/doc/publication/unts/volume%20999/volume-999-i-14668-english.pdf) also leaves room for it, for the most serious crimes, in countries that have not abolished it.
+
+At most the argument shows what a guilty person may suffer. It gives no answer to an innocent one. If courts convicted the right person in 99 capital cases out of 100, they would still condemn one innocent person in every hundred. Life imprisonment can mark the gravest wrong and protect the public while leaving a way back from a mistake. The death penalty therefore falls outside the limits proposed here.
+
+Near-perfect evidence would weaken the first reason and leave the other two. A community that keeps the penalty should have to explain how it would put right a wrongful execution.

@@ -38,11 +38,17 @@ A particular concern in many Western countries is liberal-leaning laws that pres
 
 Each can be tested. Does the law protect a universal interest, such as freedom from violence or fraud, or a preference? Would its supporters accept the same law if their opponents decided what counts as offensive or harmful? Is there a narrower rule, such as a prohibition on threats and incitement to violence, that would protect the universal interest without restricting peaceful advocacy? A law that fails these tests and is used to suppress dissenting views is a strong candidate for lawfare.
 
+Two laws in force in England and Wales show the difference that wording makes. Section 127 of the [Communications Act 2003](https://www.legislation.gov.uk/ukpga/2003/21/section/127) makes it an offence, among other things, to send a "grossly offensive" message over a public network. No threat is needed and nobody has to be harmed. Section 5 of the [Public Order Act 1986](https://www.legislation.gov.uk/ukpga/1986/64/section/5) covers "threatening or abusive" words or behaviour within the hearing or sight of someone likely to be caused harassment, alarm or distress. A threat falls within a universal protection. Gross offence is a judgement about taste and conviction, so section 127 is the harder of the two to defend.
+
+The strongest defence of such laws is that some speech does more than offend. Jeremy Waldron argues in *The Harm in Hate Speech* (2012) that public abuse of a group tells its members that they cannot count on being treated as equals, and tells others that contempt for them is normal. If that is right, the harm is to their security and not to their feelings.
+
+The argument supports a rule about abuse that puts people in fear for their safety or drives them out of public life. It gives much less support to a rule about offence, because it depends on an effect that can be looked for and may be absent. It also has to protect every group in the same way, including people with ancestral or nationalist views.
+
 A private debating society can reasonably require its members to share its aims. An association that alone controls entry to an occupation can also deny someone a livelihood. A separate route to qualification might protect both freedoms. If that route exists only on paper, the case for an equal right of entry is stronger.
 
 ## The same test reversed
 
-The same standard must apply when the positions are reversed. Suppose a nationalist government restricts liberal advocacy: it bans organisations that campaign for open immigration, or prosecutes speech that criticises the nation's founding people. The same three questions apply, and such laws would fail them for the same reasons. A test that condemns only the other side's laws is not a test.
+The same standard must apply when the positions are reversed. Suppose a nationalist government restricts liberal advocacy: it bans organisations that campaign for open immigration, or prosecutes speech that criticises the nation's founding people. The same three questions apply, and such laws would fail them for the same reasons. In 2017 the [European Court of Human Rights](https://hudoc.echr.coe.int/eng?i=001-174422) held that Russia had breached freedom of expression by fining campaigners under laws against promoting homosexuality to children. Those laws presented a contested conservative preference as a protection everyone needed. A test that condemns only the other side's laws is not a test.
 
 ## Speech, protest and association
 

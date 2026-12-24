@@ -1,7 +1,7 @@
 ---
 description: >-
-  Three tests for deciding which level should make a decision, and how the
-  nation and a region can share one, worked through with two examples.
+  Three tests for deciding which level should make a decision, how levels can
+  share one and who settles a dispute about which level decides.
 ---
 
 # How to choose the right level
@@ -86,6 +86,23 @@ A trial among existing users can show whether they buy less on the black market.
 ## Subsidiarity
 
 Taken together, the tests produce a principle often called subsidiarity: decisions should be taken at the lowest level able to take them well, and higher levels should act only where lower ones cannot. In practice most decisions sit with regions and localities, and the national level holds what needs one answer across the country, or sets the process within which regions choose. [Where each kind of law belongs](where-each-kind-of-law-belongs.md) maps the main areas of law to each level and illustrates the division with nine titles of the US Code.
+
+## Who decides which level decides?
+
+People can accept the three tests and still disagree about what they show. If the nation settles every dispute about its own powers, it can take back any decision it likes. If each region settles its own, a region can call any harm to its neighbours a local matter. Four rules guard against both:
+
+* **The level that wants to take a decision away has to justify it.** It must show which consequences spill over and why the lower level cannot deal with them.
+* **Neither level judges its own case.** An independent court, with members chosen by both levels, decides disputes about powers and publishes its reasons.
+* **Neither level changes the division alone.** A change needs the consent of the national legislature and of most regions.
+* **People can ask for the map to be redrawn.** A community that is always outvoted may belong in a different unit or need one of its own.
+
+The European Union shows why the second rule matters. National parliaments holding a third of the votes allotted to them can make the European Commission reconsider a proposal that they think belongs at a lower level. They have done so [three times](https://www.europarl.europa.eu/factsheets/en/sheet/7/the-principle-of-subsidiarity). The Commission withdrew one proposal and kept the other two. At that stage, the body whose power is questioned gives the answer.
+
+## Who counts as the community?
+
+A region of 200,000 people wants to flood a valley for a reservoir. The 2,000 people who live there oppose it by nine to one. A regional vote would approve the dam and a vote in the valley would stop it. Whoever draws the boundary has settled the question before anyone votes.
+
+Consequences fall on both groups, so neither vote is enough. The valley would lose its homes and the region might lack water. The region should have to show how much water it needs, compare leaks, wells and other sites, and offer the valley more than the price of its houses. A court should be able to test whether it did. If the water would mostly keep lawns green, the valley should keep its homes. If the region's taps would run dry and no other source exists, the region has the stronger claim and still owes the valley somewhere to live together.
 
 ## When local variation infringes a universal protection
 

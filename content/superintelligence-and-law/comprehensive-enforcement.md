@@ -18,6 +18,18 @@ Suppose 100 of the 10,000 people passing an entrance obstruct it. A system detec
 
 At two minutes per check, the 189 warnings take six hours and eighteen minutes to review. Could a steward keep the entrance clear in that time without identifying everyone who passed through it?
 
+## What if nobody can disobey?
+
+Some systems could prevent a breach instead of recording it. A car could refuse to pass the speed limit and a payment service could refuse a banned donation. Punishment comes after a choice and leaves the choice in place. Prevention removes it, and three things can go with it:
+
+* **The justified exception.** A driver may need to speed away from a landslide. A court could excuse the driver afterwards. The car cannot be persuaded at the time.
+* **The test case.** Courts often hear a challenge to a law because someone broke it and was charged. If nobody can break it, nobody is charged.
+* **Open disobedience.** Martin Luther King Jr. was jailed in 1963 for leading a march that a court had banned, and wrote [his argument about unjust laws](../understanding-law/what-are-laws.md#can-a-valid-law-be-unjust) in his cell. A system that made the march impossible would have left nothing to defend.
+
+Prevention can still be worth it. A press that stops when a hand is under it removes no choice worth keeping. It suits a grave harm that cannot be undone, a rule that a machine can apply without judgement and cases where no good exception is plausible.
+
+Elsewhere, warn the person and let them override the system. Record the override and ask for the reason afterwards. That keeps most of the benefit, because few people will override a warning without cause. Let anyone whom the system stops challenge the rule in court without having to break it first.
+
 ## Try a narrower duty first
 
 For access to parliament, compare a ban on lingering with a duty to clear an obstructed route after a reasonable request. Make allowances for people who cannot readily move. Compare a request, an order to restore access and a penalty for repeated deliberate obstruction. If the existing remedy already restores access, repeal the redundant clause.

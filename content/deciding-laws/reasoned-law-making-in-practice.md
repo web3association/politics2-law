@@ -51,7 +51,20 @@ Suppose the legislature adopts the broader law with a review clause. After two y
 
 If most orders were made against one side, [compare similar incidents](../lawfare-correction-and-accountability/recognising-lawfare-and-testing-an-allegation.md#comparing-like-cases-across-political-viewpoints), including those where the police did nothing. If access was never threatened again, did the law deter obstruction or did it deter demonstrations?
 
-Where the narrower rule would have worked as well, amend the law. Where the existing powers were sufficient, repeal the new one. A sunset clause, under which the law lapses unless it is renewed, puts the burden on its supporters to show that it is still needed. Changing a rule that people have relied on raises questions of notice, phasing and compensation, covered in [changing the rules fairly](changing-the-rules-fairly.md).
+Where the narrower rule would have worked as well, amend the law. Where the existing powers were sufficient, repeal the new one. Changing a rule that people have relied on raises questions of notice, phasing and compensation, covered in [changing the rules fairly](changing-the-rules-fairly.md).
+
+## When should a law expire automatically?
+
+A sunset clause makes a law lapse on a set date unless it is renewed. It puts the burden on the law's supporters to show that it is still needed.
+
+It also has a cost. Suppose a legislature can review 40 laws properly in a year. If 200 expire, it has to renew most of them unread, let useful protections lapse or do little else. Anyone who wants a law to disappear needs only to delay. In 2023 the UK government [dropped a plan](https://www.instituteforgovernment.org.uk/comment/government-sense-retained-eu-law-bill) to end thousands of retained EU laws automatically at the end of the year, and listed around 600 for repeal instead. The number of laws identified had grown from 2,400 to nearly 5,000 while the plan was being debated.
+
+Match the method to the law:
+
+* **Expiry** suits new powers that restrict people, [emergency powers](laws-in-an-emergency.md) and trials. If nobody makes the case for them, freedom is the safer default.
+* **Review on a fixed date** suits protections that people rely on, such as safety at work or the register of land ownership. The law continues until the legislature decides to change it.
+
+Spread the dates so that each year's reviews can be done properly. Superintelligence could examine far more laws, find conflicts and prepare the evidence. The time that people need to read a proposal and answer it would then set the limit.
 
 ## Learning from regional trials
 

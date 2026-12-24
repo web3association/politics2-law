@@ -29,6 +29,7 @@
 * [Protecting different ways of life](content/deciding-laws/protecting-different-ways-of-life.md)
 * [Citizenship, membership and equal treatment in law](content/deciding-laws/citizenship-membership-and-equal-treatment.md)
 * [Reasoned law-making in practice](content/deciding-laws/reasoned-law-making-in-practice.md)
+* [Making laws in an emergency](content/deciding-laws/laws-in-an-emergency.md)
 * [Changing the rules fairly: transition, expectations and compensation](content/deciding-laws/changing-the-rules-fairly.md)
 
 ## Universal, national, regional and local laws
@@ -62,6 +63,7 @@
 * [What if every breach could be detected?](content/superintelligence-and-law/comprehensive-enforcement.md)
 * [Evidence, testimony and access to justice](content/superintelligence-and-law/challenging-evidence.md)
 * [Challenging an automated decision](content/superintelligence-and-law/challenging-an-automated-decision.md)
+* [Should superintelligence decide cases?](content/superintelligence-and-law/deciding-cases.md)
 * [Would P = NP reopen earlier decisions?](content/superintelligence-and-law/p-versus-np-and-earlier-decisions.md)
 * [When bringing a claim costs almost nothing](content/superintelligence-and-law/cheap-claims-and-lawfare.md)
 * [Who answers for an automated wrong?](content/superintelligence-and-law/remedies-for-automated-wrongs.md)

@@ -1,7 +1,7 @@
 ---
 description: >-
-  What would repair the position of the people an unsound law harmed, and how
-  far the officials who applied it can be held responsible.
+  What would repair the position of the people an unsound law harmed, how far
+  officials can be held responsible and when they may claim immunity.
 ---
 
 # Accountability and redress after reform
@@ -43,6 +43,24 @@ Prosecutors, police, judges and civil servants have professional duties, such as
 Criminal punishment is different from political and professional accountability. A basic protection of the rule of law is that no one should be punished for an act that was not a crime when they did it. Article 15 of the International Covenant on Civil and Political Rights states this rule, and it protects everyone, including officials who enforced a law that was later repealed. Punishing officials retrospectively for applying a law that was valid at the time would invite the next government to do the same to its own critics, which fails the reversed-positions test.
 
 Officials can still be prosecuted for acts that were crimes at the time, such as fabricating evidence, perverting the course of justice or assault, even if they committed those acts while enforcing an unjust law.
+
+## When may an official claim immunity?
+
+A [majority that votes itself immunity](../deciding-laws/democracy-representation-and-the-limits-of-majority-rule.md#a-majority-votes-itself-immunity) is the extreme case. Everyday cases are harder. A judge who could be sued by every losing party might start to favour whoever was most likely to sue. An officer who could be ruined by an honest mistake might stand back when someone needed help.
+
+Some protection therefore serves the public. The question is whether it protects the work or protects a person from answering for a wrong.
+
+| Protection | What it is for | Where it should stop |
+| --- | --- | --- |
+| Lawful authority | An officer making a lawful arrest does what would otherwise be an assault | At the limits of the power, including any force beyond what is needed |
+| Protection from paying damages personally | Officials can act without fearing ruin for an honest mistake | The public body pays the victim, and deliberate or reckless wrongs stay personal |
+| Protection for debates in the legislature and decisions in court | Members and judges can speak and decide without being sued | At bribery and other crimes, with mistakes corrected by appeal |
+
+The first test is whether the injured person still has somewhere to go. Paying the victim from public funds protects both the officer's house and the person they hurt. In the United States, qualified immunity shields officials from damages unless the right they breached was "clearly established". A court can [dismiss the claim on that ground](https://www.law.cornell.edu/supct/html/07-751.ZO.html) without deciding whether there was a breach at all. The right may then never become established, and the next victim can be given the same answer.
+
+Immunity from prosecution goes much further. In 2024 the [US Supreme Court](https://www.law.cornell.edu/supremecourt/text/23-939) gave former presidents absolute immunity for acts within their core constitutional powers and at least presumptive immunity for their other official acts. Unofficial acts have none. The majority feared that a president who expected to be prosecuted by a successor would hesitate to act. The dissent answered that the ruling places a president above the law.
+
+Both dangers are real, so apply the reversed-positions test in both directions. A president's supporters should imagine a hostile prosecutor. The president's opponents should imagine that power used to commit a crime. A narrower safeguard meets the first danger without creating the second. An independent panel could have to approve any charge against a former head of government for acts in office and publish its reasons. The courts would then decide the case. High office is a reason to examine a prosecution closely. It gives no reason to leave a crime unanswered.
 
 ## Acts criminal under general principles of law
 

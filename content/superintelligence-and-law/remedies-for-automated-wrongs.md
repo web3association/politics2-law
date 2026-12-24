@@ -36,6 +36,23 @@ Suppose the guarantee has £8,000 available and 200 customers have each lost acc
 
 If £40 buys essentials until the hearing, an equal advance could reach everyone in time. If 30 households need £80 immediately and the rest can wait, paying those 30 leaves £5,600. Compare the delay and disclosure involved in identifying urgent cases with providing essentials directly. Allow people to establish urgency outside the failed service. Publish who may authorise further funds. Count an advance towards any final award, recover it only under the stated terms and keep the balance of a valid claim open. If shops also need help, budget for them separately.
 
+## What if nobody intended the harm?
+
+A company uses an agent to manage flats for 1,000 landlords. One night the agent changes a setting and locks 40 tenants out. Each spends £500 on a room and a locksmith, or £20,000 in all. The company never asked for this, the developer tested the agent carefully, and nobody can find a careless step.
+
+| Rule | Who pays | What it does well | Where it fails |
+| --- | --- | --- | --- |
+| Fault | Whoever was careless | Spares people who took proper care | Tenants must prove how the system failed, and receive nothing if nobody was careless |
+| Strict liability for the organisation using the agent | The company, whether or not it was careless | Tenants know whom to ask, and the company chose the agent and gains from it | A careful company pays for a supplier's defect unless it can recover the money |
+| Liability for a defective product | The developer | The developer is best placed to find and correct the defect | A defect can be hard to prove, and the developer may be abroad or have closed |
+| Legal personality for the agent | A fund held in the agent's name | Gives tenants one place to claim | Somebody has to fill the fund, and its owner can use it to cap their own losses |
+
+The company should pay first, without the tenants having to prove carelessness. It chose to use the agent, and the tenants did not choose the risk. It can recover the money from the developer if the agent was defective and can insure against the rest. If one failure like this happened every year, sharing it among the 1,000 landlords would cost them £20 each. Leaving it where it fell costs each tenant £500.
+
+EU law is moving part of the way. A [new directive](https://eur-lex.europa.eu/eli/dir/2024/2853/oj) treats software as a product and applies to products placed on the market after 9 December 2026. Where technical complexity makes a claim excessively difficult to prove, and a defect is likely, a court can presume the defect and leave the manufacturer to disprove it. The directive covers injury, damage to property and loss of data. The tenants' hotel bills could fall outside it, which is another reason for the company to pay first.
+
+Strict liability has limits. It suits harm to outsiders who [gained nothing from the risk](../good-laws/first-principles-harm-consent-and-reciprocity.md#does-creating-a-risk-count-as-harm). A customer who accepted a known risk in return for a lower price has a weaker claim. Punishment is a separate matter and still needs proof that a person knew what they were doing or took a reckless chance.
+
 ## May the agent buy again?
 
 Suppose the service repays Alice but still cannot establish when a withdrawal reaches the shop. Require fresh, direct approval of each order through a route both sides can check. The agent can compare offers and prepare the order. A refund after each dispute would still leave Alice financing mistakes and the shop uncertain whether it will be paid. Resume automatic purchasing only when the service can demonstrate that suppliers honour the agreed limits and withdrawals.
